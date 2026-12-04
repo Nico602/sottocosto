@@ -1,0 +1,109 @@
+{
+ "aggiornato": 1796374416835,
+ "offerte": [
+  {
+   "id": "auto-202612031252-1",
+   "da": "Claude",
+   "normale": 60000,
+   "nota": "Flying Blue Promo Rewards dicembre, -25%. Miglia a tratta. Prenotare entro 31/12/2026, viaggio entro 31/05/2027. Origine 'Europa': provare da Milano via Parigi (sul diretto CDG poca disponibilità). Tasse e supplementi in contanti non indicati dalla fonte.",
+   "prezzo": 45000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Flying Blue Promo: Europa–New York business Air France",
+   "ts": 1796298740522,
+   "url": "https://frequentmiler.com/flying-blue-promo-rewards-for-december-2026-save-25-on-select-award-flights-in-economy-premium-economy-business/",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612031252-2",
+   "da": "Claude",
+   "normale": 60000,
+   "nota": "Flying Blue Promo Rewards dicembre, -25%. Miglia a tratta. Prenotare entro 31/12/2026, viaggio entro 31/05/2027. Disponibilità a 45k prevista scarsa. Tasse in contanti non indicate dalla fonte.",
+   "prezzo": 45000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Flying Blue Promo: Europa–Miami business Air France",
+   "ts": 1796298740522,
+   "url": "https://frequentmiler.com/flying-blue-promo-rewards-for-december-2026-save-25-on-select-award-flights-in-economy-premium-economy-business/",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612031252-3",
+   "da": "Claude",
+   "normale": 60000,
+   "nota": "Flying Blue Promo Rewards dicembre, -25%. Seattle, Houston, Phoenix (Air France), Washington (KLM). Miglia a tratta. Prenotare entro 31/12/2026, viaggio entro 31/05/2027. Tasse in contanti non indicate dalla fonte.",
+   "prezzo": 45000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Flying Blue Promo: Europa–Seattle/Houston/Phoenix/Washington business",
+   "ts": 1796298740522,
+   "url": "https://suitesmile.com/blog/2026/12/01/flying-blue-promo-rewards-dec-2026/",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612031252-4",
+   "da": "Claude",
+   "normale": 85000,
+   "nota": "Flying Blue Promo Rewards dicembre, -25%. Miglia a tratta. Prenotare entro 31/12/2026, viaggio entro 31/05/2027. Tasse in contanti non indicate dalla fonte.",
+   "prezzo": 63750,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Flying Blue Promo: Europa–Singapore business KLM",
+   "ts": 1796298740522,
+   "url": "https://suitesmile.com/blog/2026/12/01/flying-blue-promo-rewards-dec-2026/",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612031252-5",
+   "da": "Claude",
+   "normale": 85000,
+   "nota": "Flying Blue Promo Rewards dicembre, -25%. Miglia a tratta. Prenotare entro 31/12/2026, viaggio entro 31/05/2027. Solo con Flying Blue Extra anche Seul e Osaka (KLM) a 63.750. Tasse in contanti non indicate dalla fonte.",
+   "prezzo": 63750,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Flying Blue Promo: Europa–San Paolo business Air France",
+   "ts": 1796298740522,
+   "url": "https://suitesmile.com/blog/2026/12/01/flying-blue-promo-rewards-dec-2026/",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612032047-1",
+   "da": "Claude",
+   "normale": null,
+   "nota": "A/R a persona, diretto easyJet da Malpensa. 158 € con 06.04–13.04.2027; altre date: 04.03–11.03 170 €, 18.03–25.03 166 €, 01.04–08.04 164 €, 26.01–02.02 183 €, 05.12–12.12 196 €. Prenotazione via Skyscanner, prezzi soggetti a variazione.",
+   "prezzo": 158,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano MXP–Sal (Capo Verde) A/R diretto easyJet",
+   "ts": 1796327220000,
+   "url": "https://www.piratinviaggio.it/voli/fermi-tutti-voli-diretti-a-r-per-capo-verde",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612032047-2",
+   "da": "Claude",
+   "normale": null,
+   "nota": "Solo andata a persona. Da Milano: Tirana 05.01 e Sofia 03.03 a 10 €, Londra 16.12 e Madrid 13.01 a 15 €, Budapest (MXP) 15.12 a 17 €, Tenerife 25.01 a 25 €, Reykjavik 09.12 a 41 €. Nessuna rotta da Bergamo. Prezzi soggetti a variazione.",
+   "prezzo": 10,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Wizz Air da Milano: voli a tratta da 10 €",
+   "ts": 1796327220000,
+   "url": "https://www.piratinviaggio.it/voli/promo-wizz-air",
+   "valuta": "EUR"
+  },
+  {
+   "id": "auto-202612040748-1",
+   "da": "Claude",
+   "normale": null,
+   "nota": "A/R a persona, voli diretti (Ryanair/easyJet). MXP 16–23/12 45 €, 17–24/01 56 €; BGY 14–21/01 45 €, 10–17/12 52 €; anche Treviso 16–23/12 54 €, Bologna 10–17/12 83 €. Post aggiornato il 03/12/2026, prezzi soggetti a variazione.",
+   "prezzo": 45,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Bergamo/Malpensa–Lanzarote A/R diretto da 45 €",
+   "ts": 1796370480000,
+   "url": "https://www.piratinviaggio.it/voli/voli-per-lanzarote-offerte-diretti",
+   "valuta": "EUR"
+  }
+ ]
+}
