@@ -1,6 +1,58 @@
 {
- "aggiornato": 1797681922406,
+ "aggiornato": 1797706803829,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Qatar Airways QR124 (A350, poltrona letto), volo diretto Malpensa–Doha. Data più conveniente 26/1/2027, 2 posti rimasti; stesso prezzo anche 21/1, 31/1, 1/2, 2/2, 6/2, 8/2, 9/2, 10/2, 11/2, 13/2, 14/2, 15/2 (QR124, QR118 serale o QR128), di solito 1 posto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 43000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Doha business, Avios (Qatar)",
+   "ts": 1797706773513,
+   "url": "https://seats.aero/i/397fUMBKTCtyQYXajLQM2R3nB4Y",
+   "id": "auto-202612191959-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air France AF1131 Malpensa–Parigi CDG + AF8 Parigi–New York JFK (777-300ER, suite individuale), 1 scalo a Parigi. Data 13/1/2027, 9 posti rimasti; stesso prezzo anche 20/12, 22/12, 23/12, 24/12 (AF1831 o AF1131 + AF8, AF1331 + AF12). Tasse 431,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 60000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–New York business, Flying Blue",
+   "ts": 1797706773513,
+   "url": "https://seats.aero/i/3Fj2YEv8JPw3DH9U2E3oNzvGUjU",
+   "id": "auto-202612191959-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air India AI138 (787-8, poltrona letto), volo diretto Malpensa–Delhi. Data più conveniente 7/1/2027, 1 posto rimasto; stesso prezzo con AI138 anche 17/1, 19/1, 21/1, 11/2, 12/2, 13/2, 14/2, e con 1 scalo (Zurigo o Varsavia) altri giorni tra 17/1 e 13/2. Tasse 87,50 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 40000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Delhi business, Aeroplan",
+   "ts": 1797706773513,
+   "url": "https://seats.aero/i/3NBwoAhgDGdc6m4b4YxzCsivymO",
+   "id": "auto-202612191959-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "A/R a persona, voli diretti in economy da Milano Malpensa o Bergamo, andata 21/1/2027 e ritorno 24/1/2027. Compagnia non indicata (prenotazione tramite Skyscanner). Pubblicata il 17/12.",
+   "prezzo": 30,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Malpensa/Bergamo–Barcellona voli diretti A/R da 30 € (21–24 gennaio)",
+   "ts": 1797706773513,
+   "url": "https://www.piratinviaggio.it/voli/voli-diretti-barcellona-da-tutta-italia",
+   "id": "auto-202612191959-4",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
