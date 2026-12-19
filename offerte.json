@@ -1,6 +1,45 @@
 {
- "aggiornato": 1797624684269,
+ "aggiornato": 1797664279092,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Amazon.it, -28% (risparmio di 70 € secondo la fonte). Minimo storico secondo Libero Tecnologia, 18/12. Scorte limitate, reso fino al 15/1/2027.",
+   "prezzo": 179.99,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Redmi Note 17 4/128 GB su Amazon a 179,99 € (minimo storico)",
+   "ts": 1797664300002,
+   "url": "https://www.libero.it/tecnologia/redmi-note-17-sconto-prezzo-promozione-amazon-130032",
+   "id": "auto-202612190810-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Turkish Airlines via Istanbul, compagnia di linea. Ampia disponibilità maggio–giugno 2027 (esempio 25/5–8/6). 518 € è il prezzo minimo pubblicato per tutte le partenze (anche Roma, Vienna, Praga…): quello da Milano non è indicato a parte. Pubblicata il 17/12.",
+   "prezzo": 518,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano–Bangkok A/R Turkish Airlines da 518 €",
+   "ts": 1797664300001,
+   "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+   "id": "auto-202612190810-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Condor, arrivo San José del Cabo (SJD). Viaggi a gennaio 2027 (esempio 18–25/1). 462 € è il prezzo minimo pubblicato per tutte le partenze europee (Milano, Zurigo, Monaco, Parigi, Praga…): il prezzo da Milano non è indicato. Pubblicata il 18/12.",
+   "prezzo": 462,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano–Los Cabos (Baja California) A/R Condor da 462 €",
+   "ts": 1797664300000,
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/",
+   "id": "auto-202612190810-1",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2170,71 +2209,6 @@
    "ts": 1796817034302,
    "url": "https://www.libero.it/tecnologia/offerte-amazon-9-dicembre-2026-129291",
    "id": "auto-202612091250-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Volo A/R da Milano da 40 € + 2 notti in doppia al Next House Copenhagen (62 € a persona). Date 18-20 gennaio 2027. Volo e hotel si prenotano separatamente. Offerta indicata fino al 2/1/2027, prezzi variabili.",
-   "prezzo": 102,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano–Copenaghen volo A/R da 40 € + 2 notti hotel centrale: 102 € a persona (18-20 gennaio)",
-   "ts": 1796799104474,
-   "url": "https://www.piratinviaggio.it/pacchetti/pacchetto-low-cost-copenaghen",
-   "id": "auto-202612090751-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": 399,
-   "nota": "Medina Belisaire & Thalasso 4* fronte mare, Yasmine Hammamet. Volo A/R, transfer, all inclusive. 374 € a persona con il codice sconto indicato nella pagina (399 € senza). Date last minute e prossimi mesi, da scegliere nel link.",
-   "prezzo": 374,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano/Bologna/Venezia–Hammamet (Tunisia) volo A/R + 7 notti 4* all inclusive da 374 €",
-   "ts": 1796799104474,
-   "url": "https://www.piratinviaggio.it/pacchetti/vacanze-all-inclusive-tunisia",
-   "id": "auto-202612090751-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Ivy Cirene Sharm Resort 4*, spiaggia privata sul reef. Da Malpensa 11-18/12 a 418 € a persona (base 2 adulti); partenze anche da Verona, Venezia, Bologna. Date da dicembre a Pasqua 2027. Prezzi variabili.",
-   "prezzo": 418,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa–Sharm voli diretti A/R + 7 notti 4* all inclusive da 418 € (11-18 dicembre)",
-   "ts": 1796799104474,
-   "url": "https://www.piratinviaggio.it/pacchetti/sharm-pacchetti-tutto-incluso",
-   "id": "auto-202612090751-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": 35000,
-   "nota": "Qatar Privilege Club. Solo andata off-peak, da/per Doha. Prenotazione entro il 14/12/2026, viaggio fino al 31/1/2027 (Natale/Capodanno probabilmente peak). Se l'itinerario parte o finisce a Bucarest, -25% su tutto il viaggio. Tasse e supplementi a parte, non indicati. In Europa anche Ginevra e Nizza ma solo economy (16.125 Avios).",
-   "prezzo": 26250,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Qatar Privilege Deals: Bucarest–Doha business/first 26.250 Avios (-25%)",
-   "ts": 1796799104474,
-   "url": "https://milelion.com/2026/12/07/qatar-airways-privilege-deals-save-25-off-selected-awards-for-december-2026-and-january-2027/",
-   "id": "auto-202612090751-4",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Farfetch (boutique varie: alcune spediscono da fuori UE, controllare dazi al checkout). Giacche uomo fino a -60% (fino al 18/12), scarpe donna fino a -70% (17/12), sneakers donna fino a -70% (20/12), PE26 fino a -70%. Codici: 15% nuovi clienti solo app (fino al 31/12); 10% carte VISA, minimo 200 €, solo prezzo pieno, max 300 € di sconto. Il -20% extra sui saldi sopra 125 € risulta scaduto il 1/12 secondo la stessa fonte.",
-   "prezzo": 70,
-   "sezione": "moda",
-   "tipo": "offerta",
-   "titolo": "Farfetch: saldi fino al -70%, Balenciaga da 70 €, Valentino da 130 €",
-   "ts": 1796799104474,
-   "url": "https://www.discoup.com/it/offerte-codice-sconto-farfetch.html",
-   "id": "auto-202612090751-5",
    "valuta": "EUR"
   }
  ]
