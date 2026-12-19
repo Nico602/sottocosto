@@ -1,6 +1,58 @@
 {
- "aggiornato": 1797664279092,
+ "aggiornato": 1797681922406,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Pegasus con scalo a Istanbul, economy. Viaggi feb-mar 2027, es. 9-16 feb, 21-28 feb, 2-9 mar. Da Venezia 126 € (8-15 feb, 22 feb-1 mar, 15-22 mar). Prenotazione via Skyscanner. Pubblicata il 17/12.",
+   "prezzo": 114,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano–Muscat (Oman) A/R Pegasus da 114 €",
+   "ts": 1797681895294,
+   "url": "https://www.secretflying.com/posts/european-cities-to-muscat-oman-from-only-e161-roundtrip/",
+   "id": "auto-202612191304-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Air Cairo, diretto, economy. Gennaio 2027, date dal 4-13 al 18-26 gen, es. 11-19 gen. Prenotazione via Skyscanner. Pubblicata il 18/12.",
+   "prezzo": 149,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano–Il Cairo volo diretto Air Cairo A/R da 149 €",
+   "ts": 1797681895294,
+   "url": "https://www.secretflying.com/posts/milan-italy-to-cairo-egypt-for-only-e59-roundtrip/",
+   "id": "auto-202612191304-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Pegasus con scalo a Istanbul, economy, 190-199 € da Milano. Disponibilità limitata gen-feb 2027 (es. 19-27 gen, 22-30 gen, 27 gen-3 feb). Prenotazione via Skyscanner. Pubblicata il 18/12.",
+   "prezzo": 190,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano–Bahrain A/R Pegasus da 190 €",
+   "ts": 1797681895294,
+   "url": "https://www.secretflying.com/posts/european-cities-to-bahrain-from-only-e215-roundtrip/",
+   "id": "auto-202612191304-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 629,
+   "nota": "-37% sul listino, argento, due ciotole. Minimo storico secondo Libero Tecnologia del 19/12; prezzo verificato alla pubblicazione, può cambiare.",
+   "prezzo": 397.99,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Impastatrice Kenwood Titanium Chef Baker su Amazon a 397,99 € (minimo storico)",
+   "ts": 1797681895294,
+   "url": "https://www.amazon.it/dp/B09GKR56PD",
+   "id": "auto-202612191304-4",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2183,32 +2235,6 @@
    "ts": 1796845824828,
    "url": "https://www.piratinviaggio.it/pacchetti/lanzarote-volo-favoloso-hotel-4-stelle",
    "id": "auto-202612092050-4",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Partenza Malpensa, A/R a persona, voli diretti secondo i link di prenotazione. 64 € per il 10-19 dicembre; 68 € per 16-23 gennaio, 1-8 febbraio e 15-22 febbraio; 79 € per 9-16 gennaio; 98 € per 17-24 dicembre. Compagnia non indicata. Pagina aggiornata l'8/12.",
-   "prezzo": 64,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano MXP–Luxor (Egitto) A/R da 64 €",
-   "ts": 1796817034302,
-   "url": "https://www.piratinviaggio.it/voli/voli-per-luxor-prezzi-incredibili",
-   "id": "auto-202612091250-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": 329.99,
-   "nota": "Amazon.it, -39%. Indicato come prezzo più basso di sempre nella selezione offerte del 9/12. Controllare il prezzo sulla scheda prima di comprare.",
-   "prezzo": 199.99,
-   "sezione": "tech",
-   "tipo": "minimo",
-   "titolo": "Amazon Kids Tablet 11 su Amazon a 199,99 € (prezzo più basso di sempre)",
-   "ts": 1796817034302,
-   "url": "https://www.libero.it/tecnologia/offerte-amazon-9-dicembre-2026-129291",
-   "id": "auto-202612091250-2",
    "valuta": "EUR"
   }
  ]
