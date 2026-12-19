@@ -1,6 +1,58 @@
 {
- "aggiornato": 1797706803829,
+ "aggiornato": 1797710379943,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. EgyptAir MS706 Malpensa–Il Cairo (A320neo) + MS912 Il Cairo–Dubai (787-9, poltrona letto), uno scalo con notte al Cairo. Data più conveniente 9/1/2027, 1 posto rimasto; stesso prezzo anche 10/1, 13/1, 19/1, 22/1 (seconda tratta su A320neo o 737 MAX, sedile reclinabile). Tasse 93,60 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 40000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Dubai business, Aeroplan",
+   "ts": 1797710356570,
+   "url": "https://seats.aero/i/39kBYBXrusqegKT8BNRsgoUKy6h",
+   "id": "auto-202612192059-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Etihad EY82, volo diretto Malpensa–Abu Dhabi su A350-1000 (suite). Data più conveniente 22/12/2026, 3 posti rimasti. Tasse 204,60 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 44000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Abu Dhabi business, Flying Blue",
+   "ts": 1797710356570,
+   "url": "https://seats.aero/i/3NhDibO3A18Qaut1ijhdvTbY77t",
+   "id": "auto-202612192059-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Lufthansa LH578, volo diretto notturno Monaco–Johannesburg su A350-900 (poltrona letto). Data più conveniente 25/1/2027, 1 posto rimasto; stesso prezzo anche 5/2 e 7/2 (LH578), 1 posto. Tasse 585,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 60686,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Johannesburg business, Miles & More",
+   "ts": 1797710356570,
+   "url": "https://seats.aero/i/3IXZ8oaf7SEto7ZNWCZbnIXutyk",
+   "id": "auto-202612192059-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona, prima classe. British Airways BA117, volo diretto Heathrow–JFK su Boeing 777. Data più conveniente 25/12/2026, 2 posti rimasti; stesso prezzo anche 8/1/2027 (BA183, 1 posto). Stesso prezzo anche Londra–Chicago 25/12 (BA295), 13/1, 20/1, 26/1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 75000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–New York first, Avios (Qatar)",
+   "ts": 1797710356570,
+   "url": "https://seats.aero/i/3NcbfLULQ7T3Ii1SJBZBaf3cuY5",
+   "id": "auto-202612192059-4",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2235,58 +2287,6 @@
    "ts": 1796885515074,
    "url": "https://www.piratinviaggio.it/pacchetti/weekend-di-lusso-ad-amsterdam",
    "id": "auto-202612100751-4",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "A/R a persona, voli diretti da Milano (aeroporto non specificato), compagnia non indicata. Reykjavík 81 € (27/1–3/2), 89 € (13–20/1), 111 € (18–25/12). Tromsø 91 € (19–26/12), 95 € (19–22/12), 106 € (9–16/2). Rovaniemi da 167 € (11–18/12). Pagina aggiornata il 9/12.",
-   "prezzo": 81,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano–Reykjavík / Tromsø / Rovaniemi voli diretti A/R da 81 € (aurora boreale)",
-   "ts": 1796845824828,
-   "url": "https://www.piratinviaggio.it/voli/aurora-boreale-voli-diretti-per-islanda-finlandia-e-norvegia",
-   "id": "auto-202612092050-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Solo andata, sconti fino al 20%, viaggi dal 12/12/2026 al 25/2/2027. Esempi a 15 €: Londra Stansted 19/12, Budapest 6/1, Barcellona 7/1, Vienna 8/1, Edimburgo 8/1, Madrid 9/1, Porto (da Bergamo) 10/1, Siviglia e Lisbona 11/1, Lanzarote 24/1, Maiorca 25/1, Stoccolma 26/1. Valencia 16 € (17/12), Malta 18 € (17/12), Parigi 20 € (20/12), Atene 20 € (11/1). Scadenza promo non indicata.",
-   "prezzo": 15,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Ryanair promo: Bergamo/Malpensa–Europa da 15 € a tratta",
-   "ts": 1796845824828,
-   "url": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
-   "id": "auto-202612092050-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Marina Lodge at Port Ghalib 4*, spiaggia privata. Da Malpensa: 308 € (20–27/1), 314 € (31/1–7/2 e 17–24/2), 328 € (14–21/2), 336 € (13–20/1), 370 € (13–20/12), 406 € (16–23/12). Prezzo a persona secondo la fonte, ricerca per 2 adulti.",
-   "prezzo": 308,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa–Marsa Alam volo diretto A/R + 7 notti 4* all inclusive fronte mare da 308 €",
-   "ts": 1796845824828,
-   "url": "https://www.piratinviaggio.it/pacchetti/marsa-alam-all-inclusive-4-fronte-mare",
-   "id": "auto-202612092050-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "THB Royal 4*, Playa Blanca, mezza pensione, navetta per la spiaggia. Bergamo 431 € (14–21/1), 497 € (18–25/2), 504 € (11–18/2); Malpensa 435 € (17–24/1), 460 € (24–31/1). Anche da Treviso e Bologna. Natale/Capodanno da 808 €. La fonte indica 'da 431 € pp'.",
-   "prezzo": 431,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo/Malpensa–Lanzarote voli diretti + 7 notti 4* mezza pensione da 431 €",
-   "ts": 1796845824828,
-   "url": "https://www.piratinviaggio.it/pacchetti/lanzarote-volo-favoloso-hotel-4-stelle",
-   "id": "auto-202612092050-4",
    "valuta": "EUR"
   }
  ]
