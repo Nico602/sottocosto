@@ -1,6 +1,71 @@
 {
- "aggiornato": 1797710379943,
+ "aggiornato": 1797750066781,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air France AF1331 Malpensa–Parigi CDG + AF26 Parigi–Los Angeles (A350, suite), 1 scalo a Parigi. Data più conveniente 22 dicembre 2026 (partenza 15:55), anche 23 dicembre. Posti rimasti: 5. Tasse 430,99 USD. Stesso prezzo anche Milano–Boston il 22 e 25 dicembre. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 60000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Los Angeles business, Flying Blue",
+   "ts": 1797750032485,
+   "url": "https://seats.aero/i/3AUQhBLoljVo6KiE3P6nBzBFN8a",
+   "id": "auto-202612200800-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air Mauritius MK15 Parigi CDG–Mauritius (A350), diretto. Data più conveniente 26 gennaio 2027 (partenza 16:20), anche 24 gennaio. Posti rimasti: 3. Tasse 312,30 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 70000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Parigi–Mauritius business, Aeroplan",
+   "ts": 1797750032485,
+   "url": "https://seats.aero/i/3DPX0wfBcfGWOklPIWh9XUKplrm",
+   "id": "auto-202612200800-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Qatar Airways QR120 Londra Heathrow–Doha (A350, Qsuite) + QR578 Doha–Delhi (A350), 1 scalo a Doha. Data 12 febbraio 2027 (partenza 09:25). Posti rimasti: 1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 55000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–Delhi business, Avios (Qatar)",
+   "ts": 1797750032485,
+   "url": "https://seats.aero/i/3Ng5NXbpsKKPc131tjZzXkYilhk",
+   "id": "auto-202612200800-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Lufthansa LH762 Monaco–Delhi (A380, First Class), diretto. Data più conveniente 7 gennaio 2027 (partenza 12:10); altre date 19, 29, 30 gennaio, 3, 4, 5, 11, 12, 14 febbraio. Posti rimasti: 1 il 7/1, da 3 a 5 su altre date. Tasse 782,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 97386,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Delhi first, Miles & More",
+   "ts": 1797750032485,
+   "url": "https://seats.aero/i/3H5sr2yHG4LHhR46a2nL8rsJOUn",
+   "id": "auto-202612200800-4",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 69.99,
+   "nota": "Minimo storico segnalato da TuttoAndroid il 19/12. Prezzo di listino 69,99 €.",
+   "prezzo": 39.99,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Cuffiette OPPO Enco Air5 su Amazon a 39,99 € (minimo storico)",
+   "ts": 1797750032485,
+   "url": "https://www.amazon.it/dp/B0H4LZDPPC",
+   "id": "auto-202612200800-5",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2235,58 +2300,6 @@
    "ts": 1796903517076,
    "url": "https://www.prontiavolare.it/voli-da-milano-e-roma-per-los-angeles-e400/",
    "id": "auto-202612101251-5",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "17–19 gennaio 2027. Volo A/R da Milano da 58 €, a&o Berlin Mitte 2 notti in doppia 43,50 € pp, ingresso giornaliero Tropical Islands 35 €. Volo, hotel ed ingresso si prenotano separatamente. Pagina aggiornata il 9/12.",
-   "prezzo": 137,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano–Berlino volo A/R + 2 notti hotel centrale + ingresso Tropical Islands da 137 €",
-   "ts": 1796885515074,
-   "url": "https://www.piratinviaggio.it/pacchetti/berlino-tropical-island-resort",
-   "id": "auto-202612100751-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "30/12–3/1. Malpensa 409 €, Bergamo 487 €, Venezia 391 €, Bologna 510 €. Noclegi Hit Rooms & Apartments 3* (8,3 su Booking), vicino al centro storico. Pasti non indicati. Pagina aggiornata il 9/12.",
-   "prezzo": 409,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Capodanno a Varsavia da Malpensa: voli diretti A/R + 4 notti hotel 3* da 409 €",
-   "ts": 1796885515074,
-   "url": "https://www.piratinviaggio.it/pacchetti/capodanno-3-stelle-varsavia",
-   "id": "auto-202612100751-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Malpensa: 22–25/1 177 €, 9–12/1 180 €, 20–23/2 186 €. Bergamo: 9–12/1 194 €, 23–26/1 195 €. Hotel 8,9 su Booking ai piedi del Castello di Buda. Scade il 9/1/2027.",
-   "prezzo": 177,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa/Bergamo–Budapest volo diretto A/R + 3 notti Carlton Hotel Buda Castle 4* con colazione da 177 €",
-   "ts": 1796885515074,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-budapest-castello-buda",
-   "id": "auto-202612100751-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Leonardo Hotel Amsterdam Rembrandtpark 4*, tram per il centro in 15–20 min. Linate 23–26/1 278 €, 13–16/2 289 €; Malpensa 19–22/2 300 €, 12–15/2 303 €. Sotto Natale circa 390–400 €. Pagina aggiornata il 9/12.",
-   "prezzo": 278,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Linate/Malpensa–Amsterdam volo diretto A/R + 3 notti hotel 4* da 278 €",
-   "ts": 1796885515074,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-di-lusso-ad-amsterdam",
-   "id": "auto-202612100751-4",
    "valuta": "EUR"
   }
  ]
