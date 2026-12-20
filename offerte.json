@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797750066781,
+ "aggiornato": 1797754406857,
  "offerte": [
   {
    "da": "Claude",
@@ -12,19 +12,6 @@
    "ts": 1797750032485,
    "url": "https://seats.aero/i/3AUQhBLoljVo6KiE3P6nBzBFN8a",
    "id": "auto-202612200800-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Sola andata a persona. Air Mauritius MK15 Parigi CDG–Mauritius (A350), diretto. Data più conveniente 26 gennaio 2027 (partenza 16:20), anche 24 gennaio. Posti rimasti: 3. Tasse 312,30 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
-   "prezzo": 70000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Parigi–Mauritius business, Aeroplan",
-   "ts": 1797750032485,
-   "url": "https://seats.aero/i/3DPX0wfBcfGWOklPIWh9XUKplrm",
-   "id": "auto-202612200800-2",
    "valuta": "EUR"
   },
   {
@@ -64,19 +51,6 @@
    "ts": 1797750032485,
    "url": "https://www.amazon.it/dp/B0H4LZDPPC",
    "id": "auto-202612200800-5",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Sola andata a persona. EgyptAir MS706 Malpensa–Il Cairo (A320neo) + MS912 Il Cairo–Dubai (787-9, poltrona letto), uno scalo con notte al Cairo. Data più conveniente 9/1/2027, 1 posto rimasto; stesso prezzo anche 10/1, 13/1, 19/1, 22/1 (seconda tratta su A320neo o 737 MAX, sedile reclinabile). Tasse 93,60 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
-   "prezzo": 40000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Milano–Dubai business, Aeroplan",
-   "ts": 1797710356570,
-   "url": "https://seats.aero/i/39kBYBXrusqegKT8BNRsgoUKy6h",
-   "id": "auto-202612192059-1",
    "valuta": "EUR"
   },
   {
@@ -142,19 +116,6 @@
    "ts": 1797706773513,
    "url": "https://seats.aero/i/3Fj2YEv8JPw3DH9U2E3oNzvGUjU",
    "id": "auto-202612191959-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Sola andata a persona. Air India AI138 (787-8, poltrona letto), volo diretto Malpensa–Delhi. Data più conveniente 7/1/2027, 1 posto rimasto; stesso prezzo con AI138 anche 17/1, 19/1, 21/1, 11/2, 12/2, 13/2, 14/2, e con 1 scalo (Zurigo o Varsavia) altri giorni tra 17/1 e 13/2. Tasse 87,50 CAD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
-   "prezzo": 40000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Milano–Delhi business, Aeroplan",
-   "ts": 1797706773513,
-   "url": "https://seats.aero/i/3NBwoAhgDGdc6m4b4YxzCsivymO",
-   "id": "auto-202612191959-3",
    "valuta": "EUR"
   },
   {
@@ -1117,19 +1078,6 @@
    "ts": 1797403963768,
    "url": "https://www.piratinviaggio.it/pacchetti/visita-i-mercatini-di-natale-a-danzica",
    "id": "auto-202612160752-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Programma Air Canada Aeroplan. Prezzo = punti minimi da comprare per lo sconto 30% (110.000–250.000, 2,625 cent a punto, 2.887,50 $ per 110.000 tasse escluse; fonte canadese, valuta da verificare). 85.000–100.000: 25%; 25.000–80.000: 20%; 15.000–24.000: 15%. Lo sconto può variare per account. Scade l'8/01/2027 alle 23:59 ora del Pacifico.",
-   "prezzo": 110000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Aeroplan: acquisto punti con sconto fino al 30%, entro l'8/01/2027",
-   "ts": 1797403963768,
-   "url": "https://milesopedia.com/en/offers/buy-points/buy-aeroplan-points-bonus/",
-   "id": "auto-202612160752-10",
    "valuta": "EUR"
   },
   {
