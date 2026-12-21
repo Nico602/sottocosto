@@ -1,6 +1,58 @@
 {
- "aggiornato": 1797836403133,
+ "aggiornato": 1797854066204,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Etihad EY126, Boeing 787-9, diretto. Data più conveniente 23/12/2026 (10:30–19:30). Posti rimasti: 1. Tasse 254,00 USD. Programma Flying Blue. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 42500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Abu Dhabi business, Flying Blue",
+   "ts": 1797854039837,
+   "url": "https://seats.aero/i/3Nc6S1soO3leMKi2IDPUjeJZwUd",
+   "id": "auto-202612211253-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. American Airlines AA87, Boeing 787-9 con suite, diretto. Data più conveniente 11/02/2027 (12:35–15:30); stessa tariffa anche 05/02 (AA91), 17/02 e 18/02 (AA87). Posti rimasti: 7. Tasse non indicate. Programma Qatar Privilege Club (Avios). Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 62000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–Chicago business, Avios (Qatar)",
+   "ts": 1797854039837,
+   "url": "https://seats.aero/i/3HPqQRoABzx2L24MftJBDVf4QAj",
+   "id": "auto-202612211253-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. LOT LO352 Monaco–Varsavia (737 MAX, business europea) + YU26 Varsavia–JFK (Boeing 777-200), uno scalo. Data più conveniente 09/02/2027 (09:45–20:35); stessa tariffa anche Monaco–Newark 10/02. Posti rimasti: 4. Tasse 245,79 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 62500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–New York business, Miles & More",
+   "ts": 1797854039837,
+   "url": "https://seats.aero/i/3INTrVcxGk2ByzTq9aMolfG8l3E",
+   "id": "auto-202612211253-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. EgyptAir MS774 Zurigo–Cairo + MS901 Cairo–Dubai, A320neo con poltrone reclinabili (non letto), scalo notturno al Cairo. Data più conveniente 06/02/2027 (13:55–09:40 del 07/02); stessa tariffa anche 30/01, 03/02, 15/02. Posti rimasti: 2. Tasse 383,58 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 37500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Zurigo–Dubai business, Miles & More",
+   "ts": 1797854039837,
+   "url": "https://seats.aero/i/3I5XKU39UysNH4E2fTIeuqx8b9Y",
+   "id": "auto-202612211253-4",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2209,45 +2261,6 @@
    "ts": 1797018653667,
    "url": "https://www.piratinviaggio.it/pacchetti/weekend-a-valencia-con-colazione-inclusa-vamos",
    "id": "auto-202612112050-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Novotel Paris Centre Gare Montparnasse 4*. 218 € a persona da Bergamo 22–25/01/2027 (ricerca per 2 adulti). Date da dicembre a febbraio. Colazione non indicata. Valida fino al 31/01/2027.",
-   "prezzo": 218,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo/Malpensa/Linate–Parigi voli diretti A/R + 3 notti Novotel Montparnasse 4* da 218 €",
-   "ts": 1796989884340,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-parigi-montparnasse",
-   "id": "auto-202612111251-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "SOL by Meliá Guadalupe 4*, Magaluf, colazione, 200 m dalla spiaggia. BGY 02–09/06/2027 382 €, 09–16/06 567 €; MXP 02–09/06 401 €, luglio 653 €, agosto 774 €. Prezzi a persona su ricerca per 2 adulti.",
-   "prezzo": 382,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo/Malpensa–Maiorca volo A/R + 7 notti SOL by Meliá 4* con colazione da 382 € (giugno 2027)",
-   "ts": 1796989884340,
-   "url": "https://www.piratinviaggio.it/pacchetti/vacanze-maiorca-colazione-4-stelle",
-   "id": "auto-202612111251-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Lella Baya & Thalasso 4*, Hammamet, all inclusive con spa. MXP 13–20/01/2027 339 €; Bologna 13–20/01 328 €; Venezia 14–21/01 377 €. Prezzi soggetti a variazione.",
-   "prezzo": 328,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa/Bologna/Venezia–Hammamet volo diretto A/R + 7 notti Lella Baya 4* all inclusive da 328 €",
-   "ts": 1796989884340,
-   "url": "https://www.piratinviaggio.it/pacchetti/tunisia-all-inclusive-viaggio",
-   "id": "auto-202612111251-3",
    "valuta": "EUR"
   }
  ]
