@@ -1,6 +1,58 @@
 {
- "aggiornato": 1797854066204,
+ "aggiornato": 1797883241721,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air France AF1331 Malpensa–Parigi CDG + AF62 Parigi–Boston (A350, suite), 1 scalo. Data più conveniente 25/12/2026 (partenza 15:55, arrivo 21:15); stesso prezzo anche il 22/12. Posti rimasti: 5. Tasse 430,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 60000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Milano–Boston business, Flying Blue",
+   "ts": 1797883208762,
+   "url": "https://seats.aero/i/3Ckv7Ls45gxsrlQZV6Ht4swQ0Zp",
+   "id": "auto-202612212100-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. American Airlines AA141 Heathrow–JFK, diretto (777-200, letto piatto). Data 22/12/2026, partenza 17:00, arrivo 20:10; altre date non rilevate. Posti rimasti: 7. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 62000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–New York business, Avios (Qatar)",
+   "ts": 1797883208762,
+   "url": "https://seats.aero/i/3LsG12DgT83zwpKFlhYEpmeH60c",
+   "id": "auto-202612212100-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. British Airways BA460 Heathrow–Madrid + Iberia IB271 Madrid–San Paolo GRU, 1 scalo con notte a Madrid: partenza 24/12/2026 08:45, ripartenza 25/12 11:50, arrivo 25/12 19:00. Posti rimasti: 1. Tasse 518,90 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 75000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–San Paolo business, Avios (British)",
+   "ts": 1797883208762,
+   "url": "https://seats.aero/i/3Nk5QF2DwXYp8oJmzPBQm4VO1F4",
+   "id": "auto-202612212100-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Egyptair MS788 Monaco–Il Cairo + MS901 Il Cairo–Dubai, 1 scalo notturno al Cairo, poltrone reclinabili (non letto piatto). Data più conveniente 10/02/2027 (partenza 14:10, arrivo 11/02 09:40); stesso prezzo anche il 05/01/2027. Posti rimasti: 2. Tasse 445,18 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 37500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Dubai business, Miles & More",
+   "ts": 1797883208762,
+   "url": "https://seats.aero/i/3IEE5F26JuoNyyT7WNHM4njfrcT",
+   "id": "auto-202612212100-4",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2209,58 +2261,6 @@
    "ts": 1797058305028,
    "url": "https://www.theflightclub.it/2026/12/comprare-milesemore/",
    "id": "auto-202612120751-8",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": 1859,
-   "nota": "Volo A/R con bagaglio, 11 notti in hotel 4*, transfer privati, auto con autista, escursioni e ingressi, guida in inglese giorni 1–5. 1.809 € a persona in 2 con codice TRAVEL100 (−100 € su 999 €), senza codice 1.859 €. Partenze anche da Roma, Bologna, Venezia, Napoli. Date a scelta (PerfectStay).",
-   "prezzo": 1809,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Tour Bali e Gili Trawangan da Milano: volo A/R + 11 notti 4* con autista e guida da 1.809 €",
-   "ts": 1797018653670,
-   "url": "https://www.piratinviaggio.it/pacchetti/indonesia-tour-4-di-bali-e-gili-trawangan-codice-sconto",
-   "id": "auto-202612112050-4",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Royal Island Resort & Spa 5*, Atollo di Baa. Include voli A/R, transfer con volo interno e motoscafo, all inclusive, escursioni, eSIM. Esempio da Milano 24/05–01/06: 1.898 € a persona in 2. Viaggi dic 2026–ott 2027. Prenotazione entro il 13/12/2026 (Voyage Privé, serve registrazione).",
-   "prezzo": 1898,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa–Maldive volo A/R + 7 notti Royal Island 5* all inclusive con idro/motoscafo da 1.898 €",
-   "ts": 1797018653669,
-   "url": "https://www.piratinviaggio.it/pacchetti/maldive-da-sogno-all-inclusive-resort-transfer",
-   "id": "auto-202612112050-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Alua Village Fuerteventura 4*, spiaggia di Esquinzo, all inclusive. Da Malpensa 21–28/01/2027 471 €, 14–21/01 483 €; da Bergamo 20–27/01 503 €, 13–20/01 508 € a persona (2 adulti). Valida fino a febbraio 2027.",
-   "prezzo": 471,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa/Bergamo–Fuerteventura volo diretto A/R + 7 notti Alua Village 4* all inclusive da 471 €",
-   "ts": 1797018653668,
-   "url": "https://www.piratinviaggio.it/pacchetti/fuerteventura-all-inclusive-di-lusso",
-   "id": "auto-202612112050-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Hotel Turia Valencia 4*, colazione inclusa. Da Bergamo: 16–19/01/2027 156 €, 30/01–02/02 175 €, 09–12/01 180 €, 13–16/02 201 € a persona. Partenze anche da Malpensa, Bologna, Verona, Treviso. Prezzi al momento della pubblicazione, pagina valida fino all'11/01/2027.",
-   "prezzo": 156,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo/Malpensa–Valencia volo A/R + 3 notti Turia 4* con colazione da 156 €",
-   "ts": 1797018653667,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-a-valencia-con-colazione-inclusa-vamos",
-   "id": "auto-202612112050-1",
    "valuta": "EUR"
   }
  ]
