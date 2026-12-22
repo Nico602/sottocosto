@@ -1,6 +1,71 @@
 {
- "aggiornato": 1797922853022,
+ "aggiornato": 1797940632397,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air France AF1127 Venezia–Parigi CDG + AF60 Parigi–Boston (777-300ER, suite), 1 scalo. Data più conveniente 13/01/2027 (09:55 → 16:05). Altre date: 14, 15, 21, 26/01 e 3, 9, 10, 11, 15/02/2027 (anche via Amsterdam con KLM). 3 posti rimasti. Tasse 432,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 60000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Venezia–Boston business, Flying Blue",
+   "ts": 1797940596078,
+   "url": "https://seats.aero/i/3KeMHE81Pxy6xrSqzDSRlPhsgFF",
+   "id": "auto-202612221256-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Lufthansa LH2367 Zurigo–Monaco + LH774 Monaco–Bangkok (A380, letto piatto), 1 scalo. Data più conveniente 03/02/2027 (09:25 → 04/02 09:05). Altre date: 26/01 e 2, 4, 6–9, 11–18/02/2027. 3 posti rimasti. Tasse 729,00 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 54025,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Zurigo–Bangkok business, Miles & More",
+   "ts": 1797940596078,
+   "url": "https://seats.aero/i/3LlOugIqMQHc95gFFXr1qsxgrtT",
+   "id": "auto-202612221256-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Qatar Airways QR120 Londra Heathrow–Doha, diretto, suite. Data 31/01/2027 (09:25 → 19:10). Altre date: 24/01 e 17/02/2027 con scalo su volo BA. 1 posto rimasto. Tasse 522,05 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 43000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–Doha business, Avios (British)",
+   "ts": 1797940596078,
+   "url": "https://seats.aero/i/3NnXB2Q5tN0yNNHVxWqAziV5WC4",
+   "id": "auto-202612221256-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Qatar Airways QR60 Monaco–Doha, diretto (787-8, letto piatto). Data 19/01/2027 (08:40 → 16:15). Altre date: 19/01 con QR58 delle 15:25 e 20/01/2027. 1 posto rimasto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 43000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Doha business, Avios (Qatar)",
+   "ts": 1797940596078,
+   "url": "https://seats.aero/i/3FJ7zhIhiDv7G5RTLoM8xuRD3l7",
+   "id": "auto-202612221256-4",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Volo EJU3989 del 07/01/2027 alle 07:20, solo andata, rilevato il 20/12 e segnato attivo. Stessa fonte: Malpensa–Hurghada easyJet 30 € il 06/01/2027 (EJU3897). Ritorno da cercare a parte; la tariffa può cambiare in ogni momento.",
+   "prezzo": 22,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Malpensa–Luxor easyJet solo andata a 22 € (7 gennaio)",
+   "ts": 1797940596078,
+   "url": "https://www.lucianoblancato.it/errori-prezzo/deal/errore-prezzo-easyjet-mxp-milan-malpensa-international-airport-lxr-luxor-mxp",
+   "id": "auto-202612221256-5",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
