@@ -1,6 +1,32 @@
 {
- "aggiornato": 1797969667599,
+ "aggiornato": 1798009269170,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Qatar Airways QR8 + QR670, con scalo a Doha (Qsuite sulla LHR–DOH, A350). Data: 20/02/2027, partenza 14:55, arrivo 21/02 alle 08:25. 2 posti rimasti. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 65000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Londra–Malé business, Avios (Qatar)",
+   "ts": 1798009245316,
+   "url": "https://seats.aero/i/3NZ2OHeXRFLU1NyvFPvm6R4Prhb",
+   "id": "auto-202612230800-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona, volo diretto FCO–JFK. Tasse 389,47 €. Disponibili anche economy (25.000 + 215,97 €) e premium (42.500 + 219,97 €). L'articolo del 21/12 non indica le date e cita in un altro passaggio cifre diverse: ricontrolla su miles-and-more.com prima di prenotare.",
+   "prezzo": 62500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Roma–New York business ITA Airways, Miles & More 62.500 miglia",
+   "ts": 1798009245316,
+   "url": "https://www.theflightclub.it/2026/12/biglietti-premio-itaairways-milesmore/",
+   "id": "auto-202612230800-2",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2352,45 +2378,6 @@
    "ts": 1797162600000,
    "url": "https://www.piratinviaggio.it/pacchetti/polonia-mercatini-di-natale-poznan",
    "id": "auto-202612131248-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "145 € a persona in due: volo diretto BGY–STN A/R 38 €, 2 notti hotel 3* 81 €, noleggio auto 3 giorni 26 €. Esempio 12–14/01/2027. Pagina aggiornata l'11/12, valida fino al 31/01/2027; prezzi variabili.",
-   "prezzo": 145,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo–Londra Stansted volo A/R + 2 notti hotel 3* Cotswolds + auto 3 giorni da 145 €",
-   "ts": 1797144696764,
-   "url": "https://www.piratinviaggio.it/pacchetti/scopri-le-cotswolds-una-regione-incredibile",
-   "id": "auto-202612130748-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Avios BA, A/R in Club World: 176.000 off-peak / 198.000 peak + tasse 499 £ a persona; quasi tutti i voli con almeno 9 posti. First: 150.000 Avios + 871 £, solo febbraio–marzo 2027. Partenza da Londra.",
-   "prezzo": 176000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "British Airways Londra–Dubai Club World: disponibilità premio aperta su tutto il 2027",
-   "ts": 1797144696764,
-   "url": "https://www.headforpoints.com/2026/12/12/dubai-avios-seats-available/",
-   "id": "auto-202612130748-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Promo segnalate su mydealz l'11/12 con circa 3 giorni residui (scadenza intorno al 14/12). Mytheresa spedisce dalla Germania: niente dazi. Sconto già applicato, nessun codice; saldi tute fino al -70%.",
-   "prezzo": 160,
-   "sezione": "moda",
-   "tipo": "offerta",
-   "titolo": "Mytheresa: accessori di lusso donna -50%, borse firmate -40%, guanti da 160 €",
-   "ts": 1797144696764,
-   "url": "https://www.mydealz.de/gutscheine/mytheresa-com",
-   "id": "auto-202612130748-3",
    "valuta": "EUR"
   }
  ]
