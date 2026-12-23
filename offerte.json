@@ -1,6 +1,45 @@
 {
- "aggiornato": 1798009269170,
+ "aggiornato": 1798027604939,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. Air France AF70 CDG–EWR, diretto, Boeing 777-300ER. Data più conveniente 11/02/2027 (9 posti); altre date allo stesso prezzo: 13/01, 20/01, 30/01, 04/02, 10/02, 12/02. Tasse 567,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 45000,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Parigi–Newark business, Flying Blue",
+   "ts": 1798027574408,
+   "url": "https://seats.aero/i/3FK0tOoKq8xgIQgOEwZ112NB5Xd",
+   "id": "auto-202612231306-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 239.99,
+   "nota": "Segnalato da HDblog il 22/12 come minimo storico (anche Navy a 149,99 €, dp B0CG6LLQX3). Prezzo variabile, verificare al momento.",
+   "prezzo": 149.99,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Garmin vívoactive 5 42 mm Ivory su Amazon a 149,99 € (minimo storico)",
+   "ts": 1798027574408,
+   "url": "https://www.amazon.it/dp/B0CG6NBJ61",
+   "id": "auto-202612231306-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 1699,
+   "nota": "Segnalato il 21/12 come minimo storico su Amazon, -41% sul prezzo consigliato di 1.699 €. Link Amazon nell'articolo.",
+   "prezzo": 999,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "TV Samsung Neo QLED 4K 75\" (2026) su Amazon a 999 € (minimo storico)",
+   "ts": 1798027574408,
+   "url": "https://multiplayer.it/notizie/il-televisore-samsung-neoqled-4k-da-75-e-al-minimo-storico-su-amazon-contrasti-nitidi-e-dettagli-convincenti.html",
+   "id": "auto-202612231306-3",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2352,32 +2391,6 @@
    "ts": 1797191475364,
    "url": "https://www.headforpoints.com/2026/12/13/dates-for-your-diary-miles-and-points-offers-about-to-close-which-you-shouldnt-miss-8/",
    "id": "auto-202612132051-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "A persona: esempio 20–23/02/2027 da Bergamo 208 €; 09–12/01 213 €, 12–15/02 236 €. Anche da MXP/LIN. Colazione esclusa. Valida fino a fine febbraio 2027; pagina del 12/12, prezzi variabili.",
-   "prezzo": 208,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo–Lisbona voli diretti A/R + 3 notti Hotel Dom Carlos Park 3* da 208 €",
-   "ts": 1797162600001,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-lisbona-hotel-ottima-posizione",
-   "id": "auto-202612131248-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "A persona in due: volo A/R da Milano da 35 € + 2 notti Park Inn by Radisson 4* (300 m dal Municipio) da 56 €. Esempio 18–20/12/2026. Volo e hotel si prenotano separatamente. Pagina aggiornata il 12/12; prezzi variabili.",
-   "prezzo": 91,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Mercatini di Natale a Poznań da Milano: volo A/R + 2 notti Park Inn 4* da 91 €",
-   "ts": 1797162600000,
-   "url": "https://www.piratinviaggio.it/pacchetti/polonia-mercatini-di-natale-poznan",
-   "id": "auto-202612131248-1",
    "valuta": "EUR"
   }
  ]
