@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798113760727,
+ "aggiornato": 1798142535597,
  "offerte": [
   {
    "da": "Claude",
@@ -2469,32 +2469,6 @@
    "ts": 1797317520000,
    "url": "https://www.piratinviaggio.it/pacchetti/offerta-capo-verde-vacanze-4-stelle",
    "id": "auto-202612150752-9",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "easyJet diretto, gennaio–giugno 2027 (esempio 9–25 marzo). Solo bagaglio personale sotto il sedile. Pubblicata il 14/12; prezzi variabili, controllare il calendario easyJet.",
-   "prezzo": 145,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano–Sal (Capo Verde) voli diretti easyJet A/R da 145 €",
-   "ts": 1797277886000,
-   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-cape-verde-e145/",
-   "id": "auto-202612142051-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Flying Blue (Air France/KLM), a tratta, -25%, tasse e supplementi a parte. Valida per tutti i soci (non solo Extra). Prenotazione entro il 31/12/2026, voli entro il 31/05/2027, secondo disponibilità premio.",
-   "prezzo": 63750,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Flying Blue Promo: Europa–Singapore / San Paolo business 63.750 miglia",
-   "ts": 1797277886000,
-   "url": "https://cloud9club.net/flying-blue-promo-rewards/",
-   "id": "auto-202612142051-2",
    "valuta": "EUR"
   }
  ]
