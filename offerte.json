@@ -1,6 +1,19 @@
 {
- "aggiornato": 1798056113255,
+ "aggiornato": 1798095726581,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Sola andata a persona. airBaltic BT1370 Zurigo–Cracovia (A220) + LOT LO2097 Cracovia–Chicago (Boeing 787-8, letto piatto), 1 scalo. Data più conveniente 11/01/2027, 6 posti. Altre date allo stesso prezzo: 28/12 (2 posti), 13/01 via Varsavia LO412+LO3 (4 posti, tasse 173,69 USD), 9-10-12-14/02 via Varsavia LX+LO3 (1 posto, tasse 158,69 USD). Tasse 150,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 62500,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Zurigo–Chicago business, Miles & More",
+   "ts": 1798095679707,
+   "url": "https://seats.aero/i/3NYsghpqdKSTCAxdbv1RUwAgyPm",
+   "id": "auto-202612240801-1",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -2404,32 +2417,6 @@
    "ts": 1797277886000,
    "url": "https://cloud9club.net/flying-blue-promo-rewards/",
    "id": "auto-202612142051-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Flying Blue (Air France/KLM), a tratta, tariffa Light (niente lounge, non modificabile), tasse a parte. Voli entro il 31/05/2027, prenotazione entro il 31/12/2026. Washington solo KLM; Cancún allo stesso prezzo solo con Flying Blue Extra.",
-   "prezzo": 45000,
-   "sezione": "punti",
-   "tipo": "offerta",
-   "titolo": "Flying Blue Promo: Europa–New York/Miami/Houston/Seattle/Phoenix/Washington business 45.000 miglia",
-   "ts": 1797231084134,
-   "url": "https://thepointsparty.com/articles/flying-blue-promo-rewards-december-2026",
-   "id": "auto-202612140751-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Da Milano 10–36 € a tratta; anche da Venezia (10–19 €) e Bologna (10–32 €). Viaggi fino a fine febbraio 2027. Pagina aggiornata il 10/12, nessuna scadenza indicata; prezzi variabili.",
-   "prezzo": 10,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Promo Wizz Air: da Milano 22 rotte in Europa da 10 € a tratta",
-   "ts": 1797231084134,
-   "url": "https://www.piratinviaggio.it/voli/promo-wizz-air",
-   "id": "auto-202612140751-2",
    "valuta": "EUR"
   }
  ]
