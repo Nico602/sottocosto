@@ -1,6 +1,19 @@
 {
- "aggiornato": 1798373033890,
+ "aggiornato": 1798401518818,
  "offerte": [
+  {
+   "da": "Claude",
+   "normale": null,
+   "nota": "Etihad Airways via Abu Dhabi, da Malpensa o Fiumicino, viaggi gennaio–marzo 2027. 558 € è il prezzo da Roma; da Milano il link indica circa 578 €. Esempio Milano: 15–22/03/2027. Incluso solo bagaglio a mano. Pubblicata il 26/12, prezzi variabili.",
+   "prezzo": 558,
+   "sezione": "voli",
+   "tipo": "offerta",
+   "titolo": "Milano/Roma–Seychelles (Mahé) A/R Etihad da 558 €",
+   "ts": 1798401488438,
+   "url": "https://www.prontiavolare.it/voli-etihad-airways-da-italia-per-le-seychelles-261226/",
+   "id": "auto-202612272058-1",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "normale": null,
@@ -1663,71 +1676,6 @@
    "ts": 1797576773739,
    "url": "https://stileo.it/esci/alexander-mcqueen/162005237",
    "id": "auto-202612180752-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "2–4/02/2027, a persona: volo da 37 € + hotel da 60 € in doppia (9,3 su Booking), da prenotare separatamente. Aeroporto di Milano e trattamento non indicati. Pubblicata il 17/12, scade il 17/01/2027; prezzi variabili.",
-   "prezzo": 97,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Milano–Danzica volo A/R + 2 notti Podewils Old Town 5* sul fiume da 97 €",
-   "ts": 1797537132136,
-   "url": "https://www.piratinviaggio.it/pacchetti/volo-hotel-5-sul-fiume-meno-di-100euro",
-   "id": "auto-202612172052-1",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "La Grande Pensão Residencial Alcobia 3*, vicino a Rossio. BGY: 30/01–02/02/2027 166 €, 27/02–02/03 172 €, 16–19/01 173 €, 23–26/01 174 €, 13–16/03 175 €. MXP da 201 € (27/02–02/03), LIN da 221 € (29/01–01/02). Prezzo a persona secondo il titolo, ricerca per 2 adulti: verificare. Pubblicata il 17/12, scade il 17/01/2027.",
-   "prezzo": 166,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Bergamo–Lisbona volo diretto A/R + 3 notti in centro con colazione da 166 €",
-   "ts": 1797537132136,
-   "url": "https://www.piratinviaggio.it/pacchetti/weekend-lisbona-colazione-pensione",
-   "id": "auto-202612172052-2",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": 677,
-   "nota": "8 giorni. 627 € a persona in due con codice TRAVEL100 (−100 € su 999 €), 677 € senza. Transfer solo all'andata, guida in italiano durante le visite. Hotel non indicato. Partenze last minute e fino ad aprile. Aggiornata il 17/12, scade il 17/01/2027.",
-   "prezzo": 627,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Tour di Malta da Milano/Venezia/Bologna: volo A/R + 7 notti mezza pensione con guida da 627 €",
-   "ts": 1797537132136,
-   "url": "https://www.piratinviaggio.it/pacchetti/malta-tour-mezza-pensione",
-   "id": "auto-202612172052-3",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "MXP, 4 notti: 23–27/01/2027 825 €, 27–31/01 836 €, 06–10/02 876 €, 19–23/02 889 €, 06–10/03 903 €. 7 notti da 993 € (23–30/01). Prezzo a persona secondo il titolo, ricerca per 2 adulti: verificare. Aggiornata il 17/12, scade il 17/01/2027.",
-   "prezzo": 825,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa–New York volo diretto A/R + 4 notti Edison Times Square 4* con colazione da 825 €",
-   "ts": 1797537132136,
-   "url": "https://www.piratinviaggio.it/pacchetti/new-york-con-volo-diretto-e-colazione-inclusa",
-   "id": "auto-202612172052-4",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "normale": null,
-   "nota": "Prezzo = spesa minima. Banner 'fino al -25%' visto su YOOX; soglia e scadenza (17/12/2026) secondo Discoup. Non è chiaro se valga anche sugli articoli già scontati: provare nel carrello. YOOX spedisce dall'Italia: niente dazi.",
-   "prezzo": 200,
-   "sezione": "moda",
-   "tipo": "offerta",
-   "titolo": "YOOX regali last minute: sconto 15/20/25% nel carrello da 200 €, scade stasera 17/12",
-   "ts": 1797537132136,
-   "url": "https://www.yoox.com/it/donna",
-   "id": "auto-202612172052-5",
    "valuta": "EUR"
   }
  ]
