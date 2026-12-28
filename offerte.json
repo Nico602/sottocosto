@@ -1,9 +1,47 @@
 {
- "aggiornato": 1798459158737,
+ "aggiornato": 1798487750939,
  "offerte": [
   {
    "da": "Claude",
-   "id": "auto-202612281258-1",
+   "normale": null,
+   "nota": "Sola andata a persona. SWISS LX282, diretto, A350-900, partenza 22:30 arrivo 10:00. Data più conveniente 4/2/2027 (3 posti); stesso prezzo anche 30/12, 1–9/1, 12–16/1, 25–28/1, 9 e 11/2. Tasse 550,50 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 61636,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Zurigo–Johannesburg business, Miles & More",
+   "ts": 1798487731377,
+   "url": "https://seats.aero/i/3O0oIq0GXSGH6KtM1t1u1Of2LmN",
+   "id": "auto-202612282055-1",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 419,
+   "nota": "-50% sul listino. Minimo storico segnalato da iPhoneItalia il 27/12; venduto e spedito da Amazon da verificare al checkout. Prezzo può cambiare in qualsiasi momento.",
+   "prezzo": 209.5,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Ray-Ban Meta Wayfarer Gen 2 nero opaco su Amazon a 209,50 € (minimo storico)",
+   "ts": 1798487731377,
+   "url": "https://www.amazon.it/dp/B0FLYDJHB4",
+   "id": "auto-202612282055-2",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
+   "normale": 89.99,
+   "nota": "-50% sul listino. Minimo storico segnalato da iPhoneItalia il 27/12. Controllare il colore: il prezzo può valere solo per una variante.",
+   "prezzo": 44.99,
+   "sezione": "tech",
+   "tipo": "minimo",
+   "titolo": "Mouse Logitech MX Anywhere 3S su Amazon a 44,99 € (minimo storico)",
+   "ts": 1798487731377,
+   "url": "https://www.amazon.it/dp/B07W6HKCX4",
+   "id": "auto-202612282055-3",
+   "valuta": "EUR"
+  },
+  {
+   "da": "Claude",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH574 diretto Monaco–Città del Capo (A350, letto piatto), 13/01/2027 ore 19:25, 4 posti. Altre date allo stesso prezzo: 31/12 e 02/01 (LH574 diretto, 1-2 posti); 03, 04, 05, 07, 08, 11, 12 gennaio con scalo a Francoforte (LH576) o Zurigo (Edelweiss WK8084/8086). Tasse 585 USD (581-614 USD sulle altre date). Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 63687,
@@ -12,11 +50,11 @@
    "titolo": "Monaco–Città del Capo business, Miles & More",
    "ts": 1798459134129,
    "url": "https://seats.aero/i/3O5i4FSVPK27lekZ6Qax7hvBevl",
+   "id": "auto-202612281258-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-1",
    "normale": null,
    "nota": "Sola andata a persona. LOT Polish Airlines: LO356 Monaco–Varsavia (06:50) + LO33 Varsavia–Miami (Boeing 787-8, letto piatto), uno scalo a Varsavia. Data più conveniente: 9 gennaio 2027 (stesso giorno anche con LO352 alle 09:45). Posti rimasti: 1. Tasse 245,89 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -25,11 +63,11 @@
    "titolo": "Monaco–Miami business, Miles & More",
    "ts": 1798441037324,
    "url": "https://seats.aero/i/3Nxn8q1F8V8JX8xCE5ia2vfxTwj",
+   "id": "auto-202612280757-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-2",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH1872 Monaco–Roma Fiumicino (29/12 21:40) + ITA Airways AZ614 Roma–Boston (30/12 10:15, A330, letto piatto), uno scalo con notte a Roma. Data: 29 dicembre 2026, unica trovata. Posti rimasti: 2. Tasse 471,09 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -38,11 +76,11 @@
    "titolo": "Monaco–Boston business, Miles & More",
    "ts": 1798441037324,
    "url": "https://seats.aero/i/3NormE0Y7I0GAcpvlxF5iIBZ6pl",
+   "id": "auto-202612280757-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-3",
    "normale": 429,
    "nota": "Prezzo più basso di sempre, segnalato da iPhoneItalia (27/12) e TuttoTech (24/12). Il prezzo vale solo per alcune misure (TuttoTech lo indica per la misura 10): controlla la tua prima di comprare. Pochi giorni fa era a 399 €.",
    "prezzo": 299,
@@ -51,11 +89,11 @@
    "titolo": "Oura Ring 5 Silver su Amazon a 299 € (minimo storico)",
    "ts": 1798441037324,
    "url": "https://www.amazon.it/dp/B0GRJVBPH3",
+   "id": "auto-202612280757-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-4",
    "normale": 1699,
    "nota": "4K Mini LED. Minimo storico segnalato da Libero Tecnologia il 27/12, listino 1.699 € (-44%). Una settimana fa era a 999 €.",
    "prezzo": 949,
@@ -64,11 +102,11 @@
    "titolo": "TV Samsung Neo QLED 75\" QN72H (QE75QN72HAUXZT, 2026) su Amazon a 949 € (minimo storico)",
    "ts": 1798441037324,
    "url": "https://www.amazon.it/dp/B0H26W59PS",
+   "id": "auto-202612280757-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-5",
    "normale": 74.99,
    "nota": "Prezzo più basso di sempre secondo Libero Tecnologia (27/12). Prezzo precedente 74,99 € (-60%).",
    "prezzo": 29.99,
@@ -77,11 +115,11 @@
    "titolo": "Amazon Fire TV Stick 4K (ultimo modello) su Amazon a 29,99 € (minimo storico)",
    "ts": 1798441037324,
    "url": "https://www.amazon.it/dp/B0GSH6FCBN",
+   "id": "auto-202612280757-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-6",
    "normale": 919,
    "nota": "Versione italiana. Minimo storico segnalato da Libero Tecnologia il 27/12, listino 919 € (-25%).",
    "prezzo": 689.9,
@@ -90,11 +128,11 @@
    "titolo": "Samsung Galaxy S26 FE 256 GB Graphite su Amazon a 689,90 € (minimo storico)",
    "ts": 1798441037324,
    "url": "https://www.amazon.it/dp/B0HC3C2TGC",
+   "id": "auto-202612280757-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612280757-7",
    "normale": 279.99,
    "nota": "Minimo storico segnalato da iPhoneItalia il 27/12; prezzo precedente 279,99 € (-43%).",
    "prezzo": 159.93,
@@ -103,11 +141,11 @@
    "titolo": "Spazzolino Philips Sonicare DiamondClean Smart 9400 su Amazon a 159,93 € (minimo storico)",
    "ts": 1798441037324,
    "url": "https://www.amazon.it/dp/B0CGHZNB9W",
+   "id": "auto-202612280757-7",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612272058-1",
    "normale": null,
    "nota": "Etihad Airways via Abu Dhabi, da Malpensa o Fiumicino, viaggi gennaio–marzo 2027. 558 € è il prezzo da Roma; da Milano il link indica circa 578 €. Esempio Milano: 15–22/03/2027. Incluso solo bagaglio a mano. Pubblicata il 26/12, prezzi variabili.",
    "prezzo": 558,
@@ -116,11 +154,11 @@
    "titolo": "Milano/Roma–Seychelles (Mahé) A/R Etihad da 558 €",
    "ts": 1798401488438,
    "url": "https://www.prontiavolare.it/voli-etihad-airways-da-italia-per-le-seychelles-261226/",
+   "id": "auto-202612272058-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612271303-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1681 + AF24, con scalo a Parigi CDG (B777-300ER, posti business a suite). Data più conveniente 04/02/2027, 9 posti rimasti; altre date 21/01 (AF1381+AF22 o AF1681+AF24) e 28/01/2027. Tasse 787,49 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -129,11 +167,11 @@
    "titolo": "Londra–Los Angeles business, Flying Blue",
    "ts": 1798373002177,
    "url": "https://seats.aero/i/3KHhNTiaWLTrRFSOBrqXm6iTl3l",
+   "id": "auto-202612271303-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612271303-2",
    "normale": null,
    "nota": "Sola andata a persona. KLM KL1000 + KL605, con scalo ad Amsterdam (B787-10). Data più conveniente 02/02/2027, 9 posti rimasti; altra data 03/02/2027 con Air France AF1381 + AF80 via Parigi, 6 posti. Tasse 787,49 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -142,11 +180,11 @@
    "titolo": "Londra–San Francisco business, Flying Blue",
    "ts": 1798373002177,
    "url": "https://seats.aero/i/3DRLBII3ZzddDFrUnoJ2tYuWInc",
+   "id": "auto-202612271303-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612271303-3",
    "normale": 899,
    "nota": "Venduto da Amazon, spedizione gratuita Prime. Prezzo verificato da HDblog il 26/12 alle 10:58, può cambiare.",
    "prezzo": 499,
@@ -155,11 +193,11 @@
    "titolo": "TV LG QNED evo MiniLED 50\" (50QNED86B6B, 2026) su Amazon a 499 € (minimo storico)",
    "ts": 1798373002177,
    "url": "https://www.amazon.it/dp/B0GWN8KYY3",
+   "id": "auto-202612271303-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612271303-4",
    "normale": 949,
    "nota": "QD-OLED 31,5\" 4K. Prezzo segnalato da HDblog il 26/12, offerta indicata fino al 31/12. Pagabile in 12 rate senza interessi.",
    "prezzo": 688.49,
@@ -168,11 +206,11 @@
    "titolo": "Monitor ASUS ROG Strix OLED XG32UQDMS 32\" 4K su Amazon a 688,49 € (minimo storico)",
    "ts": 1798373002177,
    "url": "https://www.amazon.it/dp/B0GPNT35B4",
+   "id": "auto-202612271303-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612271303-5",
    "normale": 1399,
    "nota": "Colore Grigio, venduto e spedito da Amazon. Sconto applicato al checkout. Segnalato da HDblog il 26/12 alle 17:00.",
    "prezzo": 949,
@@ -181,11 +219,11 @@
    "titolo": "Google Pixel 11 Pro XL 256 GB su Amazon a 949 € (nuovo minimo)",
    "ts": 1798373002177,
    "url": "https://www.amazon.it/dp/B0H62PJHDM",
+   "id": "auto-202612271303-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612270805-1",
    "normale": null,
    "nota": "Sola andata a persona. Iberia IB592 Parigi CDG–Madrid + IB341 Madrid–Chicago O'Hare, 1 scalo a Madrid (primo tratto in business europea, il lungo raggio con poltrona letto). Data più conveniente 21/01/2027 (9 posti rimasti); stesso prezzo anche 12/01 (1 posto), 27/01 (5), 03/02 (9), 04/02 (2). Tasse 381,49 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 57000,
@@ -194,11 +232,11 @@
    "titolo": "Parigi–Chicago business, Avios (British)",
    "ts": 1798355130579,
    "url": "https://seats.aero/i/3O2rMxjdWCvX3dkBkny07Y4SYtx",
+   "id": "auto-202612270805-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612262101-1",
    "normale": null,
    "nota": "Condor con scalo a Francoforte. Gennaio–febbraio 2027, posti limitati: es. 22–29/1, 22/1–5/2, 25/1–5/2, 25/1–8/2 (391–396 €). Prenotazione via Skyscanner (mercato AT). Pubblicata il 26/12.",
    "prezzo": 391,
@@ -207,11 +245,11 @@
    "titolo": "Milano–San José del Cabo (Messico) A/R Condor da 391 €",
    "ts": 1798315272873,
    "url": "https://www.secretflying.com/posts/milan-italy-to-san-jose-del-cabo-mexico-for-only-e297-roundtrip/",
+   "id": "auto-202612262101-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612262101-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF22 diretto, Boeing 777-300ER con suite. Data più conveniente 21/1/2027 (anche AF24 lo stesso giorno); altre date 26/1 e 2/2. 9 posti rimasti. Tasse 567,89 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -220,11 +258,11 @@
    "titolo": "Parigi–Los Angeles business, Flying Blue",
    "ts": 1798315272873,
    "url": "https://seats.aero/i/3ELvc0NlARYjLEme0JfqfpRn9eH",
+   "id": "auto-202612262101-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612262101-3",
    "normale": null,
    "nota": "Sola andata a persona. Air India AI152 diretto, Boeing 787-8, 13/1/2027. 1 posto rimasto. Tasse 176,30 USD. Altre date con scalo (Swiss/ITA + Air India) 7/1, 13/1, 18/1 a 62.500 miglia e circa 196–202 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -233,11 +271,11 @@
    "titolo": "Zurigo–Delhi business, Miles & More",
    "ts": 1798315272873,
    "url": "https://seats.aero/i/3NhHAVKysjMJ8Qc4nsYwVMCgKm8",
+   "id": "auto-202612262101-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612262101-4",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR8 + QR1002, scalo a Doha (Qsuite sulla tratta Londra–Doha), 20/2/2027. 1 posto rimasto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 45000,
@@ -246,11 +284,11 @@
    "titolo": "Londra–Dubai business, Avios (Qatar)",
    "ts": 1798315272873,
    "url": "https://seats.aero/i/3Nq8mCRHcEkfa6tiK1zgZlVwAdT",
+   "id": "auto-202612262101-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612262101-5",
    "normale": 590,
    "nota": "Boutique Murbes.com (Italia, niente dazi), prezzo letto sull'elenco Stileo. Disponibilità della 37 non visibile: da controllare sulla scheda.",
    "prezzo": 236,
@@ -259,11 +297,11 @@
    "titolo": "McQueen sneaker donna 611698 1041 nero/bianco su Murbes a 236 € (-60%)",
    "ts": 1798315272873,
    "url": "https://stileo.it/esci/alexander-mcqueen/160258888",
+   "id": "auto-202612262101-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-1",
    "normale": null,
    "nota": "Sola andata a persona. SWISS LX1342 Zurigo–Varsavia + LOT LO21 Varsavia–Los Angeles (Boeing 787-8, posto lie-flat), 1 scalo. Data più conveniente: 12/02/2027, partenza 07:05, arrivo 14:15. Altre date allo stesso prezzo: 23/01 e 19/02 da Zurigo, 21/01 e 11/02 da Monaco (tasse 230 USD circa). Posti rimasti: 1. Tasse 158,59 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -272,11 +310,11 @@
    "titolo": "Zurigo–Los Angeles business, Miles & More",
    "ts": 1798286561093,
    "url": "https://seats.aero/i/3NTMYFxT3dH3lIRCneMlDarSG9i",
+   "id": "auto-202612261302-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-2",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH772, diretto, Airbus A380, posto lie-flat. Data: 26/01/2027, partenza 22:10, arrivo 27/01 alle 14:50. Posti rimasti: 4. Tasse 671,40 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62754,
@@ -285,11 +323,11 @@
    "titolo": "Monaco–Bangkok business, Miles & More",
    "ts": 1798286561093,
    "url": "https://seats.aero/i/3LSAFNLLM00kSUBLX8qC38X3we3",
+   "id": "auto-202612261302-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-3",
    "normale": null,
    "nota": "Sola andata a persona. KLM KL1004 Londra–Amsterdam + KL691 Amsterdam–Toronto (Airbus A330-300, posto lie-flat), 1 scalo. Data: 28/12/2026, partenza 10:00, arrivo 15:40; stesso giorno anche alle 08:40 con KL1002. Posti rimasti: 6. Tasse 714,70 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -298,11 +336,11 @@
    "titolo": "Londra–Toronto business, Flying Blue",
    "ts": 1798286561093,
    "url": "https://seats.aero/i/388miC7v6l8hAU8wudh9kziCcxb",
+   "id": "auto-202612261302-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-4",
    "normale": 699,
    "nota": "Modello UE65U8090HUXZT, -39%. Minimo storico segnalato da Libero Tecnologia il 26/12. Prezzo Amazon variabile.",
    "prezzo": 427.97,
@@ -311,11 +349,11 @@
    "titolo": "TV Samsung Crystal UHD 4K 65\" U8090 (2026) su Amazon a 427,97 € (minimo storico)",
    "ts": 1798286561093,
    "url": "https://www.amazon.it/dp/B0GZLFC5ZL",
+   "id": "auto-202612261302-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-5",
    "normale": 1639,
    "nota": "Colore nero, -9%. Minimo storico segnalato da Libero Tecnologia il 26/12.",
    "prezzo": 1499,
@@ -324,11 +362,11 @@
    "titolo": "Apple iPhone 18 Pro Max 256 GB su Amazon a 1.499 € (minimo storico)",
    "ts": 1798286561093,
    "url": "https://www.amazon.it/dp/B0HJBBZZQZ",
+   "id": "auto-202612261302-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-6",
    "normale": 529,
    "nota": "Brushed Silver, misura 10 (altre misure e colori da verificare). -25%. Segnalato da Tom's Hardware il 26/12 come minimo di sempre.",
    "prezzo": 399,
@@ -337,11 +375,11 @@
    "titolo": "Oura Ring 5 su Amazon a 399 € (minimo storico)",
    "ts": 1798286561093,
    "url": "https://www.amazon.it/dp/B0GRKF99YR",
+   "id": "auto-202612261302-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-7",
    "normale": 249,
    "nota": "2,2 litri, rosso ciliegia, -35%. Segnalata da Tom's Hardware il 26/12 come minimo di sempre.",
    "prezzo": 161.9,
@@ -350,11 +388,11 @@
    "titolo": "Cocotte Staub in ghisa 20 cm su Amazon a 161,90 € (minimo storico)",
    "ts": 1798286561093,
    "url": "https://www.amazon.it/dp/B002SN9SYG",
+   "id": "auto-202612261302-7",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612261302-8",
    "normale": 59.99,
    "nota": "Disco, versione italiana. Minimo storico secondo lo storico prezzi di Webscontisti (26/12).",
    "prezzo": 16.99,
@@ -363,11 +401,11 @@
    "titolo": "Battlefield 6 Standard Edition PS5 su Amazon a 16,99 € (minimo storico)",
    "ts": 1798286561093,
    "url": "https://www.amazon.it/dp/B0FJY461CJ",
+   "id": "auto-202612261302-8",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-1",
    "normale": null,
    "nota": "Sola andata a persona. LOT: LH1612 Monaco–Varsavia (A319, business europea) + LO45 Varsavia–Toronto (787-9), 1 scalo. Data più conveniente 13/02/2027 (partenza 11:20); stesso prezzo anche il 20/01/2027. 3 posti rimasti. Tasse 188,90 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -376,11 +414,11 @@
    "titolo": "Monaco–Toronto business, Miles & More",
    "ts": 1798269136922,
    "url": "https://seats.aero/i/3Jh1g4CHEag5a5M2hk5w8rCl53s",
+   "id": "auto-202612260812-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France: AF1723 Monaco–Parigi CDG (E190) + AF8 Parigi–New York JFK (777-300ER), 1 scalo. Data più conveniente 11/01/2027 (partenza 11:50); stesso prezzo anche il 12/01/2027. 2 posti rimasti. Tasse 514,69 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -389,11 +427,11 @@
    "titolo": "Monaco–New York business, Flying Blue",
    "ts": 1798269136922,
    "url": "https://seats.aero/i/3FLQ0MUDwMYPZJhmcsp9h5nrigr",
+   "id": "auto-202612260812-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-3",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR8 Londra Heathrow–Doha (A350-900, Qsuite), diretto. Data 20/02/2027 (partenza 14:55). 2 posti rimasti. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -402,11 +440,11 @@
    "titolo": "Londra–Doha business, Avios (Qatar)",
    "ts": 1798269136922,
    "url": "https://seats.aero/i/3Nf23W6lCpdhjSNBYcjkp7YD9VU",
+   "id": "auto-202612260812-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-4",
    "normale": null,
    "nota": "Sola andata a persona. 2L1638 Zurigo–Malpensa (E195) + United UA18 Malpensa–Newark (777, lie-flat), 1 scalo con notte a Milano: il volo lungo parte da Malpensa il giorno dopo alle 9:45. Data più conveniente 10/02/2027; stesso prezzo anche il 02/02/2027. 2 posti rimasti. Tasse 353,29 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -415,11 +453,11 @@
    "titolo": "Zurigo–Newark business, Miles & More",
    "ts": 1798269136922,
    "url": "https://seats.aero/i/3M8t57TZiMbb4MwXzrSjF4ahPAp",
+   "id": "auto-202612260812-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-5",
    "normale": null,
    "nota": "Solo andata, aggiornato il 25/12. Da Bergamo: Skopje 23/01 9 €, Tirana 08/01 10 €, Bucarest 13/01 14 €, Londra 15/01, Parigi 10/01, Vienna 11/01, Valencia 24/01, Malta 06/02 15 €, Barcellona 08/01 17 €, Lanzarote 23/02 20 €. Da Malpensa: Bilbao 28/01 12 €, Madrid 22/01 e Alicante 13 €, Malaga 14/01 14 €, Tenerife 27/01 19 €, Sharm 08/01 e Luxor 07/01 26 €, Reykjavik 08/01 35 €. Prezzi variabili.",
    "prezzo": 9,
@@ -428,11 +466,11 @@
    "titolo": "Voli a tratta da Bergamo e Malpensa in Europa da 9 € (gennaio–febbraio)",
    "ts": 1798269136922,
    "url": "https://www.piratinviaggio.it/voli/voli-a-tratta-low-cost",
+   "id": "auto-202612260812-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612260812-6",
    "normale": 549,
    "nota": "Segnalato il 26/12 da TuttoAndroid come prezzo più basso registrato per questa configurazione; sconto contenuto (-13%).",
    "prezzo": 479.99,
@@ -441,11 +479,11 @@
    "titolo": "Tablet Lenovo Idea Tab Pro Gen 2 13\" 8/256 GB su Amazon a 479,99 € (minimo storico)",
    "ts": 1798269136922,
    "url": "https://www.amazon.it/dp/B0GXDYW51R",
+   "id": "auto-202612260812-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612252100-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF60 (Boeing 777-300ER), diretto, CDG 14:00 → BOS 16:05. Data più conveniente 7 gennaio 2027, 6 posti rimasti; altre date a 60.000 miglia: 26, 27, 28 dicembre, 14, 20, 21, 27 gennaio, 3 e 9 febbraio. Tasse 567,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -454,11 +492,11 @@
    "titolo": "Parigi–Boston business, Flying Blue",
    "ts": 1798228824101,
    "url": "https://seats.aero/i/3IoKjpqDtBGrZZcHAWGksu46G0Q",
+   "id": "auto-202612252100-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612252100-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF66 (Airbus A350-900), diretto, CDG 14:00 → ORD 16:15. Data più conveniente 13 gennaio 2027, 9 posti rimasti; altre date a 60.000 miglia: 27 dicembre, 12 e 26 gennaio, 4 e 12 febbraio. Tasse 567,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -467,11 +505,11 @@
    "titolo": "Parigi–Chicago business, Flying Blue",
    "ts": 1798228824101,
    "url": "https://seats.aero/i/3FzLHMkOQFdKYrwhRULvyK9x0V1",
+   "id": "auto-202612252100-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612251300-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF2 CDG–JFK, diretto, Boeing 777-300ER. Data più conveniente 30/12/2026, partenza 08:30. 9 posti rimasti. Tasse 567,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -480,11 +518,11 @@
    "titolo": "Parigi–New York business, Flying Blue",
    "ts": 1798200000194,
    "url": "https://seats.aero/i/3Dwy28xRJjQCNFGbEYqip7uR0zz",
+   "id": "auto-202612251300-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612251300-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF80 CDG–SFO, diretto, Boeing 777-300ER. Data 26/12/2026, partenza 10:10. 9 posti rimasti. Tasse 567,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -493,11 +531,11 @@
    "titolo": "Parigi–San Francisco business, Flying Blue",
    "ts": 1798200000194,
    "url": "https://seats.aero/i/3FRKAoJfgOTTF1mvs6pVqxrnyu7",
+   "id": "auto-202612251300-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-1",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR8 + QR670, con scalo a Doha. Data: 20/02/2027, partenza da Heathrow alle 14:55, arrivo a Malé il 21/02 alle 08:25. 2 posti rimasti. Tasse 602,50 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 65000,
@@ -506,11 +544,11 @@
    "titolo": "Londra–Malé business, Avios (British)",
    "ts": 1798182706391,
    "url": "https://seats.aero/i/3Nsg36tibQn8NpWefxadt10ZKs8",
+   "id": "auto-202612250811-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-2",
    "normale": null,
    "nota": "Sola andata a persona. Swiss LX1342 Zurigo–Varsavia (A220) + LOT LO45 Varsavia–Toronto (787-9), con scalo a Varsavia. Data: 13/02/2027, partenza alle 07:05, arrivo alle 20:35. Stessa tariffa anche da Monaco il 13/02 (LH1612 + LO45, tasse 188,90 USD). 3 posti rimasti. Tasse 116,60 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -519,11 +557,11 @@
    "titolo": "Zurigo–Toronto business, Miles & More",
    "ts": 1798182706391,
    "url": "https://seats.aero/i/3KkMKkYyzEJt1X31UOjtitaUXz9",
+   "id": "auto-202612250811-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-3",
    "normale": null,
    "nota": "Solo andata. Esempi a 15 €: Tirana 6/01, Budapest 7/01, Lisbona 9/01, Madrid e Parigi Beauvais 10/01, Marrakech 14/01, Porto da Bergamo 14/01, Bruxelles 16/01, Valencia 17/01, Londra Stansted 19/01. Viaggi fino a febbraio 2027. Aggiornata il 24/12; prezzi variabili, scadenza non indicata.",
    "prezzo": 15,
@@ -532,11 +570,11 @@
    "titolo": "Promo Ryanair da Milano e Bergamo: voli a tratta da 15 €",
    "ts": 1798182706391,
    "url": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
+   "id": "auto-202612250811-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-4",
    "normale": null,
    "nota": "Andata e ritorno, economy, 1 scalo, easyJet o Air Cairo. Date d'esempio: 23–31/01/2027. Bagaglio non indicato. Da Roma Fiumicino 482 € con Air Cairo (16–24/01). Pubblicata il 23/12, scade il 17/01/2027.",
    "prezzo": 529,
@@ -545,11 +583,11 @@
    "titolo": "Malpensa–Zanzibar A/R easyJet/Air Cairo da 529 €",
    "ts": 1798182706391,
    "url": "https://www.piratinviaggio.it/voli/voli-italia-zanzibar",
+   "id": "auto-202612250811-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-5",
    "normale": 1349,
    "nota": "-7% sul listino di 1.349 €. Minimo storico secondo Tom's Hardware (24/12). Prezzo variabile: controllare prima di comprare.",
    "prezzo": 1249.74,
@@ -558,11 +596,11 @@
    "titolo": "Sony Alpha 6700 su Amazon a 1.249,74 € (minimo storico)",
    "ts": 1798182706391,
    "url": "https://www.amazon.it/dp/B0CB8T476W",
+   "id": "auto-202612250811-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-6",
    "normale": 499,
    "nota": "-25% sul listino di 499 €. Minimo storico secondo Tom's Hardware (24/12). Prezzo variabile: controllare prima di comprare.",
    "prezzo": 374.25,
@@ -571,11 +609,11 @@
    "titolo": "Cassa Sonos Move 2 su Amazon a 374,25 € (minimo storico)",
    "ts": 1798182706391,
    "url": "https://www.amazon.it/dp/B0CHFQ8SWH",
+   "id": "auto-202612250811-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612250811-7",
    "normale": 239.99,
    "nota": "-15% sul listino di 239,99 €. Minimo storico secondo Tom's Hardware (24/12). Prezzo variabile: controllare prima di comprare.",
    "prezzo": 203.99,
@@ -584,11 +622,11 @@
    "titolo": "Xiaomi Watch S5 41 mm su Amazon a 203,99 € (minimo storico)",
    "ts": 1798182706391,
    "url": "https://www.amazon.it/dp/B0HJZ3P9VG",
+   "id": "auto-202612250811-7",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1381 + AF70, con scalo a Parigi CDG (Londra–Parigi A220, Parigi–Newark 777-300ER con letto). Data più conveniente 27 gennaio 2027; altre date allo stesso prezzo: 4, 10 e 11 febbraio, e 25 dicembre (tasse 756,79 USD). Posti rimasti: 9. Tasse 787,59 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 45000,
@@ -597,11 +635,11 @@
    "titolo": "Londra–Newark business, Flying Blue",
    "ts": 1798113721543,
    "url": "https://seats.aero/i/3KmsBwSFGxZm5Z1aOpLCZHIJ7iH",
+   "id": "auto-202612241302-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF356, diretto, A350-900 con suite. Data più conveniente 8 gennaio 2027; altre date dirette: 26 e 28 dicembre, 23 gennaio, 9 febbraio (AF356/AF358); via Amsterdam con KLM anche 19 gennaio e 3 febbraio (tasse 535 USD). Posti rimasti: 4. Tasse 526,10 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -610,11 +648,11 @@
    "titolo": "Parigi–Toronto business, Flying Blue",
    "ts": 1798113721543,
    "url": "https://seats.aero/i/3FRGIsdFOKRcEHJm2ipCPOZ7ACL",
+   "id": "auto-202612241302-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-3",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH1612 Monaco–Varsavia (business europea, A319) + LOT LO3 Varsavia–Chicago (787-8 con letto), un solo scalo. Data più conveniente 15 gennaio 2027; altre date: 7 e 13 gennaio, 9, 10, 12 e 14 febbraio. Posti rimasti: 5. Tasse 230,89 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -623,11 +661,11 @@
    "titolo": "Monaco–Chicago business, Miles & More",
    "ts": 1798113721543,
    "url": "https://seats.aero/i/3Njj2KUUS6KbXSySOLU1retHcvH",
+   "id": "auto-202612241302-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-4",
    "normale": null,
    "nota": "Condor, gennaio–aprile 2027 con disponibilità quasi quotidiana (esempio 19–29 gennaio). Pubblicata da Fly4free il 23/12; il prezzo 'da 335 €' è indicato per l'offerta da più città europee, tra cui Milano: verifica la tariffa sulle date scelte.",
    "prezzo": 335,
@@ -636,11 +674,11 @@
    "titolo": "Milano–Toronto A/R Condor da 335 €",
    "ts": 1798113721543,
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/",
+   "id": "auto-202612241302-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-5",
    "normale": 1489,
    "nota": "Venduto da Roborock Official EU, spedito da Amazon. -46% sul prezzo di lancio di 1.489 €. Segnalato da TuttoAndroid il 23/12 sera; prezzo variabile.",
    "prezzo": 799,
@@ -649,11 +687,11 @@
    "titolo": "Robot Roborock Saros 20 su Amazon a 799 € (minimo storico)",
    "ts": 1798113721543,
    "url": "https://www.amazon.it/dp/B0G4NBBZLG",
+   "id": "auto-202612241302-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612241302-6",
    "normale": 49.99,
    "nota": "Disponibilità immediata su Amazon.it, -24% sul listino. Segnalato da TuttoAndroid il 24/12; prezzo variabile.",
    "prezzo": 37.99,
@@ -662,11 +700,11 @@
    "titolo": "Auricolari OPPO Enco Buds3s su Amazon a 37,99 € (minimo storico)",
    "ts": 1798113721543,
    "url": "https://www.amazon.it/dp/B0HR9DC7LD",
+   "id": "auto-202612241302-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612240801-1",
    "normale": null,
    "nota": "Sola andata a persona. airBaltic BT1370 Zurigo–Cracovia (A220) + LOT LO2097 Cracovia–Chicago (Boeing 787-8, letto piatto), 1 scalo. Data più conveniente 11/01/2027, 6 posti. Altre date allo stesso prezzo: 28/12 (2 posti), 13/01 via Varsavia LO412+LO3 (4 posti, tasse 173,69 USD), 9-10-12-14/02 via Varsavia LX+LO3 (1 posto, tasse 158,69 USD). Tasse 150,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -675,11 +713,11 @@
    "titolo": "Zurigo–Chicago business, Miles & More",
    "ts": 1798095679707,
    "url": "https://seats.aero/i/3NYsghpqdKSTCAxdbv1RUwAgyPm",
+   "id": "auto-202612240801-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612232101-1",
    "normale": null,
    "nota": "Sola andata a persona. ITA Airways AZ573 Zurigo–Roma Fiumicino + AZ630 Roma–Miami (A330-900neo, sedile flat), 1 scalo a Roma con notte (arrivo 20:35, ripartenza 10:20 del giorno dopo). Data più conveniente 10/02/2027; altre date 04/02 (2 posti), 05/02, 25/01; anche da Monaco il 18/02. Posti rimasti: 1. Tasse 399,69 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -688,11 +726,11 @@
    "titolo": "Zurigo–Miami business, Miles & More",
    "ts": 1798056065740,
    "url": "https://seats.aero/i/3MCOqzLo7KpVgvUNtKhw2ilO8sb",
+   "id": "auto-202612232101-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612232101-2",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR96, diretto, Airbus A350-900. Data più conveniente 09/02/2027 (15:10–22:50); altre date 15/02 (QR96) e 17/02 (QR94). Posti rimasti: 1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -701,11 +739,11 @@
    "titolo": "Zurigo–Doha business, Avios (Qatar)",
    "ts": 1798056065740,
    "url": "https://seats.aero/i/3FQjeV44eMyq9v58YSijGFn6L1v",
+   "id": "auto-202612232101-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612232101-3",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1415 Zurigo–Parigi CDG + AF4 Parigi–New York JFK (777-300ER, suite), 1 scalo a Parigi. Data più conveniente 10/02/2027 (06:30, arrivo 12:55); molte altre date gennaio–febbraio (12, 14, 19, 26, 27/01; 3, 4, 9, 11/02), anche KLM via Amsterdam. Posti rimasti: 9. Tasse 446,29 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -714,11 +752,11 @@
    "titolo": "Zurigo–New York business, Flying Blue",
    "ts": 1798056065740,
    "url": "https://seats.aero/i/3NFWVFwl0Mp1DXqwoC6zIP9ITzN",
+   "id": "auto-202612232101-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612232101-4",
    "normale": null,
    "nota": "Sola andata, tariffa Light. Riservata agli iscritti a Flying Blue Extra; stessa promo Extra in business per Bogotá, Seoul, Osaka 63.750 miglia. Prenotazione entro 31/12/2026, viaggio entro 31/05/2027. Partenza dall'Italia possibile con collegamento via Parigi o Amsterdam sullo stesso biglietto, se c'è disponibilità. Tasse e supplementi a parte, programma Flying Blue.",
    "prezzo": 45000,
@@ -727,11 +765,11 @@
    "titolo": "Flying Blue Promo Rewards: Europa–Cancún business 45.000 miglia (solo Flying Blue Extra)",
    "ts": 1798056065740,
    "url": "https://www.theflightclub.it/2026/12/offerte-mensili-dicembre-flying-blue-airfrance-klm/amp/",
+   "id": "auto-202612232101-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612232101-5",
    "normale": null,
    "nota": "Pubblicata il 23/12. Air Cairo con scalo al Cairo, bagaglio a mano e oggetto personale. Viaggi gennaio–febbraio 2027, disponibilità variabile per tratta. 427 € è il prezzo minimo dell'offerta (anche da Roma, Praga, Vienna): verificare la tariffa da Milano. Combinazione Milano–Nairobi–Hurghada–Milano da 446 € (es. 17–29/01/2027).",
    "prezzo": 427,
@@ -740,11 +778,11 @@
    "titolo": "Milano–Nairobi (Kenya) A/R Air Cairo da 427 €",
    "ts": 1798056065740,
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
+   "id": "auto-202612232101-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612231306-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF70 CDG–EWR, diretto, Boeing 777-300ER. Data più conveniente 11/02/2027 (9 posti); altre date allo stesso prezzo: 13/01, 20/01, 30/01, 04/02, 10/02, 12/02. Tasse 567,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 45000,
@@ -753,11 +791,11 @@
    "titolo": "Parigi–Newark business, Flying Blue",
    "ts": 1798027574408,
    "url": "https://seats.aero/i/3FK0tOoKq8xgIQgOEwZ112NB5Xd",
+   "id": "auto-202612231306-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612231306-2",
    "normale": 239.99,
    "nota": "Segnalato da HDblog il 22/12 come minimo storico (anche Navy a 149,99 €, dp B0CG6LLQX3). Prezzo variabile, verificare al momento.",
    "prezzo": 149.99,
@@ -766,11 +804,11 @@
    "titolo": "Garmin vívoactive 5 42 mm Ivory su Amazon a 149,99 € (minimo storico)",
    "ts": 1798027574408,
    "url": "https://www.amazon.it/dp/B0CG6NBJ61",
+   "id": "auto-202612231306-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612231306-3",
    "normale": 1699,
    "nota": "Segnalato il 21/12 come minimo storico su Amazon, -41% sul prezzo consigliato di 1.699 €. Link Amazon nell'articolo.",
    "prezzo": 999,
@@ -779,11 +817,11 @@
    "titolo": "TV Samsung Neo QLED 4K 75\" (2026) su Amazon a 999 € (minimo storico)",
    "ts": 1798027574408,
    "url": "https://multiplayer.it/notizie/il-televisore-samsung-neoqled-4k-da-75-e-al-minimo-storico-su-amazon-contrasti-nitidi-e-dettagli-convincenti.html",
+   "id": "auto-202612231306-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612230800-1",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR8 + QR670, con scalo a Doha (Qsuite sulla LHR–DOH, A350). Data: 20/02/2027, partenza 14:55, arrivo 21/02 alle 08:25. 2 posti rimasti. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 65000,
@@ -792,11 +830,11 @@
    "titolo": "Londra–Malé business, Avios (Qatar)",
    "ts": 1798009245316,
    "url": "https://seats.aero/i/3NZ2OHeXRFLU1NyvFPvm6R4Prhb",
+   "id": "auto-202612230800-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612230800-2",
    "normale": null,
    "nota": "Sola andata a persona, volo diretto FCO–JFK. Tasse 389,47 €. Disponibili anche economy (25.000 + 215,97 €) e premium (42.500 + 219,97 €). L'articolo del 21/12 non indica le date e cita in un altro passaggio cifre diverse: ricontrolla su miles-and-more.com prima di prenotare.",
    "prezzo": 62500,
@@ -805,11 +843,11 @@
    "titolo": "Roma–New York business ITA Airways, Miles & More 62.500 miglia",
    "ts": 1798009245316,
    "url": "https://www.theflightclub.it/2026/12/biglietti-premio-itaairways-milesmore/",
+   "id": "auto-202612230800-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-1",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR38, Boeing 777-300ER con suite, diretto: Parigi CDG 22:00 → Doha 06:20 (+1), 9 febbraio 2027. Posti rimasti: 1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -818,11 +856,11 @@
    "titolo": "Parigi–Doha business, Avios (Qatar)",
    "ts": 1797969625749,
    "url": "https://seats.aero/i/39muF3wK0MZCOmtOB15UtVek1Xk",
+   "id": "auto-202612222100-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-2",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH718, A350-900, diretto: Monaco 16:05 → Seoul Incheon 11:15 (+1), 26 dicembre 2026. Posti rimasti: 3. Altre date: 25/12 diretto (1 posto); 24 e 25/12 con scalo a Francoforte (LH95/97/103 + LH712). Tasse 665,50 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60384,
@@ -831,11 +869,11 @@
    "titolo": "Monaco–Seoul business, Miles & More",
    "ts": 1797969625749,
    "url": "https://seats.aero/i/3No3nGm9sHqzeFIJl2eqHYvKoip",
+   "id": "auto-202612222100-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-3",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH762, A380, diretto: Monaco 12:10 → Delhi 00:05 (+1), 26 dicembre 2026. Stesso volo anche 23, 24 e 25/12; il 24 e 26/12 anche con scalo a Francoforte (LH760). Posti rimasti non indicati. Tasse 650,60 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 48355,
@@ -844,11 +882,11 @@
    "titolo": "Monaco–Delhi business, Miles & More",
    "ts": 1797969625749,
    "url": "https://seats.aero/i/3H5xE7kgcLMr27ckgV8rjqKKjj7",
+   "id": "auto-202612222100-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-4",
    "normale": null,
    "nota": "Sola andata a persona. KLM KL1012 + KL835 (777-300ER), uno scalo ad Amsterdam: Londra Heathrow 17:05 → Singapore 16:15 (+1), 13 gennaio 2027. Stesso giorno anche KL1010 alle 15:45. Posti rimasti: 1. Tasse 721,40 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 63750,
@@ -857,11 +895,11 @@
    "titolo": "Londra–Singapore business, Flying Blue",
    "ts": 1797969625749,
    "url": "https://seats.aero/i/3FuVlnwvO92ha6VmBDxjsC7DBYw",
+   "id": "auto-202612222100-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-5",
    "normale": null,
    "nota": "Pacchetti Bundle&Go con bonus 60%, solo per titolari di carta di pagamento Miles & More emessa in Italia (o BE, CH, AT, UK, USA). Small 125 € per 8.000 miglia (1,56 cent), Medium 1.050 € per 80.000, Large 1.850 € per 160.000, X-Large 2.650 € per 240.000 (1,10 cent a miglio). Limite 300.000 miglia l'anno. Scade il 31/12/2026 alle 23:59.",
    "prezzo": 240000,
@@ -870,11 +908,11 @@
    "titolo": "Miles & More: acquisto miglia con bonus 60% per titolari di carta Miles & More italiana, entro il 31/12",
    "ts": 1797969625749,
    "url": "https://www.theflightclub.it/en/2026/12/buy-milesemore/",
+   "id": "auto-202612222100-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-6",
    "normale": null,
    "nota": "Pubblicata da Secret Flying il 22/12/2026, andata e ritorno in economy. Compagnia e date nel post (sezione riservata agli abbonati): verifica su Google Flights o Skyscanner prima di prenotare.",
    "prezzo": 663,
@@ -883,11 +921,11 @@
    "titolo": "Milano/Roma–Sydney (Australia) A/R da 663 €",
    "ts": 1797969625749,
    "url": "https://www.secretflying.com/posts/milan-or-rome-italy-to-sydney-australia-from-only-e663-roundtrip/",
+   "id": "auto-202612222100-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612222100-7",
    "normale": null,
    "nota": "Pubblicata da Secret Flying il 21/12/2026, andata e ritorno in economy. Compagnia e date nel post (sezione riservata agli abbonati): verifica su Google Flights o Skyscanner prima di prenotare.",
    "prezzo": 460,
@@ -896,11 +934,11 @@
    "titolo": "Milano–Kuala Lumpur (Malesia) A/R da 460 €",
    "ts": 1797969625749,
    "url": "https://www.secretflying.com/posts/milan-italy-to-kuala-lumpur-malaysia-for-only-e355-roundtrip/",
+   "id": "auto-202612222100-7",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612221256-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1127 Venezia–Parigi CDG + AF60 Parigi–Boston (777-300ER, suite), 1 scalo. Data più conveniente 13/01/2027 (09:55 → 16:05). Altre date: 14, 15, 21, 26/01 e 3, 9, 10, 11, 15/02/2027 (anche via Amsterdam con KLM). 3 posti rimasti. Tasse 432,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -909,11 +947,11 @@
    "titolo": "Venezia–Boston business, Flying Blue",
    "ts": 1797940596078,
    "url": "https://seats.aero/i/3KeMHE81Pxy6xrSqzDSRlPhsgFF",
+   "id": "auto-202612221256-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612221256-2",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH2367 Zurigo–Monaco + LH774 Monaco–Bangkok (A380, letto piatto), 1 scalo. Data più conveniente 03/02/2027 (09:25 → 04/02 09:05). Altre date: 26/01 e 2, 4, 6–9, 11–18/02/2027. 3 posti rimasti. Tasse 729,00 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 54025,
@@ -922,11 +960,11 @@
    "titolo": "Zurigo–Bangkok business, Miles & More",
    "ts": 1797940596078,
    "url": "https://seats.aero/i/3LlOugIqMQHc95gFFXr1qsxgrtT",
+   "id": "auto-202612221256-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612221256-3",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR120 Londra Heathrow–Doha, diretto, suite. Data 31/01/2027 (09:25 → 19:10). Altre date: 24/01 e 17/02/2027 con scalo su volo BA. 1 posto rimasto. Tasse 522,05 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -935,11 +973,11 @@
    "titolo": "Londra–Doha business, Avios (British)",
    "ts": 1797940596078,
    "url": "https://seats.aero/i/3NnXB2Q5tN0yNNHVxWqAziV5WC4",
+   "id": "auto-202612221256-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612221256-4",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR60 Monaco–Doha, diretto (787-8, letto piatto). Data 19/01/2027 (08:40 → 16:15). Altre date: 19/01 con QR58 delle 15:25 e 20/01/2027. 1 posto rimasto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -948,11 +986,11 @@
    "titolo": "Monaco–Doha business, Avios (Qatar)",
    "ts": 1797940596078,
    "url": "https://seats.aero/i/3FJ7zhIhiDv7G5RTLoM8xuRD3l7",
+   "id": "auto-202612221256-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612221256-5",
    "normale": null,
    "nota": "Volo EJU3989 del 07/01/2027 alle 07:20, solo andata, rilevato il 20/12 e segnato attivo. Stessa fonte: Malpensa–Hurghada easyJet 30 € il 06/01/2027 (EJU3897). Ritorno da cercare a parte; la tariffa può cambiare in ogni momento.",
    "prezzo": 22,
@@ -961,11 +999,11 @@
    "titolo": "Malpensa–Luxor easyJet solo andata a 22 € (7 gennaio)",
    "ts": 1797940596078,
    "url": "https://www.lucianoblancato.it/errori-prezzo/deal/errore-prezzo-easyjet-mxp-milan-malpensa-international-airport-lxr-luxor-mxp",
+   "id": "auto-202612221256-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1327 Venezia–Parigi CDG + AF6 Parigi–New York JFK (777-300ER, suite individuale), 1 scalo a Parigi. Data più conveniente 12/1/2027, 1 posto rimasto; stesso prezzo anche 23/12, 24/12 e 25/12/2026 (AF1127, AF1327, AF1427 o AF1727 + AF4, AF6, AF8, AF10 o AF12; il 24/12 anche KLM via Amsterdam), fino a 5 posti. Tasse 432,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -974,11 +1012,11 @@
    "titolo": "Venezia–New York business, Flying Blue",
    "ts": 1797922900000,
    "url": "https://seats.aero/i/3FSSy4RX2YRZ82opngrUWRtHZkP",
+   "id": "auto-202612220800-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-10",
    "normale": 590,
    "nota": "Venduto da Murbes.com (sede in Italia, Sovizzo VI: niente dazi), trovato su Stileo. Prezzo e prezzo pieno letti su Stileo, non sulla scheda del negozio. Disponibilità del 37 non verificata.",
    "prezzo": 236,
@@ -987,11 +1025,11 @@
    "titolo": "McQueen sneaker donna Tough Canvas 718261 8391 su Murbes a 236 € (-60%)",
    "ts": 1797922900000,
    "url": "https://stileo.it/esci/alexander-mcqueen/161223110",
+   "id": "auto-202612220800-10",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-2",
    "normale": null,
    "nota": "Sola andata a persona. British Airways BA213 (777) Londra Heathrow–Boston in first, volo diretto, prenotabile con Avios del Qatar Privilege Club. Data 26/12/2026, 1 posto rimasto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 88000,
@@ -1000,11 +1038,11 @@
    "titolo": "Londra–Boston first, Avios (Qatar)",
    "ts": 1797922900000,
    "url": "https://seats.aero/i/3NhGzaZFwnFGZkPTyWJ2Fe4lIgz",
+   "id": "auto-202612220800-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-3",
    "normale": null,
    "nota": "Sola andata a persona. KLM KL1000 Londra Heathrow–Amsterdam + KL791 Amsterdam–San Paolo GRU (777-300ER, suite individuale), 1 scalo ad Amsterdam. Data 25/12/2026, 3 posti rimasti. Tasse 706,80 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 63750,
@@ -1013,11 +1051,11 @@
    "titolo": "Londra–San Paolo business, Flying Blue",
    "ts": 1797922900000,
    "url": "https://seats.aero/i/3I8Bo41x2LR6VzvIRhJMG4LzdjS",
+   "id": "auto-202612220800-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-4",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1581 Londra Heathrow–Parigi CDG + AF92 Parigi–Miami (777-300ER, suite individuale), 1 scalo a Parigi. Data più conveniente 13/1/2027, 9 posti rimasti; stesso prezzo anche 12/1, 14/1 e 15/1 (AF1581 + AF92, il 13/1 anche AF1681 + AF90), 5-7 posti. Tasse 787,29 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 45000,
@@ -1026,11 +1064,11 @@
    "titolo": "Londra–Miami business, Flying Blue",
    "ts": 1797922900000,
    "url": "https://seats.aero/i/3EcrWQwhKqpZdnV72D60peO6Oz7",
+   "id": "auto-202612220800-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-5",
    "normale": 1099.99,
    "nota": "-28% sul listino di 1.099,99 €. Indicato come minimo storico da Libero Tecnologia il 22/12 (https://www.libero.it/tecnologia/offerte-amazon-22-dicembre-2026-130322); prezzo verificato alla pubblicazione, può cambiare.",
    "prezzo": 794.3,
@@ -1039,11 +1077,11 @@
    "titolo": "Garmin fēnix 9 51 mm su Amazon a 794,30 € (minimo storico)",
    "ts": 1797922900000,
    "url": "https://www.amazon.it/dp/B0HFP18YKP",
+   "id": "auto-202612220800-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-6",
    "normale": 499.99,
    "nota": "-30% sul listino di 499,99 €. Indicato come minimo storico da Libero Tecnologia il 22/12 (https://www.libero.it/tecnologia/offerte-amazon-22-dicembre-2026-130322); prezzo verificato alla pubblicazione, può cambiare.",
    "prezzo": 349,
@@ -1052,11 +1090,11 @@
    "titolo": "Amazon Alexa Tablet 12 Pro 128 GB su Amazon a 349 € (minimo storico)",
    "ts": 1797922900000,
    "url": "https://www.amazon.it/dp/B0FMS4QB9M",
+   "id": "auto-202612220800-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-7",
    "normale": 690,
    "nota": "Venduto da Murbes.com (sede in Italia, Sovizzo VI: niente dazi), trovato su Stileo. Prezzo e prezzo pieno letti su Stileo, non sulla scheda del negozio. Disponibilità del 37 non verificata.",
    "prezzo": 276,
@@ -1065,11 +1103,11 @@
    "titolo": "McQueen sneaker donna Port 837144 9213 su Murbes a 276 € (-60%)",
    "ts": 1797922900000,
    "url": "https://stileo.it/esci/alexander-mcqueen/161892680",
+   "id": "auto-202612220800-7",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-8",
    "normale": 660,
    "nota": "Venduto da Murbes.com (sede in Italia, Sovizzo VI: niente dazi), trovato su Stileo. Prezzo e prezzo pieno letti su Stileo, non sulla scheda del negozio. Disponibilità del 37 non verificata.",
    "prezzo": 264,
@@ -1078,11 +1116,11 @@
    "titolo": "McQueen sneaker donna Larry 718255 8953 su Murbes a 264 € (-60%)",
    "ts": 1797922900000,
    "url": "https://stileo.it/esci/alexander-mcqueen/161223109",
+   "id": "auto-202612220800-8",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612220800-9",
    "normale": 660,
    "nota": "Venduto da Murbes.com (sede in Italia, Sovizzo VI: niente dazi), trovato su Stileo. Prezzo e prezzo pieno letti su Stileo, non sulla scheda del negozio. Disponibilità del 37 non verificata.",
    "prezzo": 264,
@@ -1091,11 +1129,11 @@
    "titolo": "McQueen sneaker donna S.Rubber Washing Leather 811362 1537 su Murbes a 264 € (-60%)",
    "ts": 1797922900000,
    "url": "https://stileo.it/esci/alexander-mcqueen/161892678",
+   "id": "auto-202612220800-9",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612212100-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1331 Malpensa–Parigi CDG + AF62 Parigi–Boston (A350, suite), 1 scalo. Data più conveniente 25/12/2026 (partenza 15:55, arrivo 21:15); stesso prezzo anche il 22/12. Posti rimasti: 5. Tasse 430,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -1104,11 +1142,11 @@
    "titolo": "Milano–Boston business, Flying Blue",
    "ts": 1797883208762,
    "url": "https://seats.aero/i/3Ckv7Ls45gxsrlQZV6Ht4swQ0Zp",
+   "id": "auto-202612212100-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612212100-2",
    "normale": null,
    "nota": "Sola andata a persona. American Airlines AA141 Heathrow–JFK, diretto (777-200, letto piatto). Data 22/12/2026, partenza 17:00, arrivo 20:10; altre date non rilevate. Posti rimasti: 7. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62000,
@@ -1117,11 +1155,11 @@
    "titolo": "Londra–New York business, Avios (Qatar)",
    "ts": 1797883208762,
    "url": "https://seats.aero/i/3LsG12DgT83zwpKFlhYEpmeH60c",
+   "id": "auto-202612212100-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612212100-3",
    "normale": null,
    "nota": "Sola andata a persona. British Airways BA460 Heathrow–Madrid + Iberia IB271 Madrid–San Paolo GRU, 1 scalo con notte a Madrid: partenza 24/12/2026 08:45, ripartenza 25/12 11:50, arrivo 25/12 19:00. Posti rimasti: 1. Tasse 518,90 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 75000,
@@ -1130,11 +1168,11 @@
    "titolo": "Londra–San Paolo business, Avios (British)",
    "ts": 1797883208762,
    "url": "https://seats.aero/i/3Nk5QF2DwXYp8oJmzPBQm4VO1F4",
+   "id": "auto-202612212100-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612212100-4",
    "normale": null,
    "nota": "Sola andata a persona. Egyptair MS788 Monaco–Il Cairo + MS901 Il Cairo–Dubai, 1 scalo notturno al Cairo, poltrone reclinabili (non letto piatto). Data più conveniente 10/02/2027 (partenza 14:10, arrivo 11/02 09:40); stesso prezzo anche il 05/01/2027. Posti rimasti: 2. Tasse 445,18 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 37500,
@@ -1143,11 +1181,11 @@
    "titolo": "Monaco–Dubai business, Miles & More",
    "ts": 1797883208762,
    "url": "https://seats.aero/i/3IEE5F26JuoNyyT7WNHM4njfrcT",
+   "id": "auto-202612212100-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612211253-1",
    "normale": null,
    "nota": "Sola andata a persona. Etihad EY126, Boeing 787-9, diretto. Data più conveniente 23/12/2026 (10:30–19:30). Posti rimasti: 1. Tasse 254,00 USD. Programma Flying Blue. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 42500,
@@ -1156,11 +1194,11 @@
    "titolo": "Monaco–Abu Dhabi business, Flying Blue",
    "ts": 1797854039837,
    "url": "https://seats.aero/i/3Nc6S1soO3leMKi2IDPUjeJZwUd",
+   "id": "auto-202612211253-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612211253-2",
    "normale": null,
    "nota": "Sola andata a persona. American Airlines AA87, Boeing 787-9 con suite, diretto. Data più conveniente 11/02/2027 (12:35–15:30); stessa tariffa anche 05/02 (AA91), 17/02 e 18/02 (AA87). Posti rimasti: 7. Tasse non indicate. Programma Qatar Privilege Club (Avios). Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62000,
@@ -1169,11 +1207,11 @@
    "titolo": "Londra–Chicago business, Avios (Qatar)",
    "ts": 1797854039837,
    "url": "https://seats.aero/i/3HPqQRoABzx2L24MftJBDVf4QAj",
+   "id": "auto-202612211253-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612211253-3",
    "normale": null,
    "nota": "Sola andata a persona. LOT LO352 Monaco–Varsavia (737 MAX, business europea) + YU26 Varsavia–JFK (Boeing 777-200), uno scalo. Data più conveniente 09/02/2027 (09:45–20:35); stessa tariffa anche Monaco–Newark 10/02. Posti rimasti: 4. Tasse 245,79 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -1182,11 +1220,11 @@
    "titolo": "Monaco–New York business, Miles & More",
    "ts": 1797854039837,
    "url": "https://seats.aero/i/3INTrVcxGk2ByzTq9aMolfG8l3E",
+   "id": "auto-202612211253-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612211253-4",
    "normale": null,
    "nota": "Sola andata a persona. EgyptAir MS774 Zurigo–Cairo + MS901 Cairo–Dubai, A320neo con poltrone reclinabili (non letto), scalo notturno al Cairo. Data più conveniente 06/02/2027 (13:55–09:40 del 07/02); stessa tariffa anche 30/01, 03/02, 15/02. Posti rimasti: 2. Tasse 383,58 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 37500,
@@ -1195,11 +1233,11 @@
    "titolo": "Zurigo–Dubai business, Miles & More",
    "ts": 1797854039837,
    "url": "https://seats.aero/i/3I5XKU39UysNH4E2fTIeuqx8b9Y",
+   "id": "auto-202612211253-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612210759-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF460, diretto Parigi CDG–San Paolo GRU, A350 con suite. Data più conveniente 29/12/2026 (9 posti); stesso prezzo anche 26/12, 31/12 e 1/1/2027, e con KLM via Amsterdam il 27/12. Tasse 526,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 63750,
@@ -1208,11 +1246,11 @@
    "titolo": "Parigi–San Paolo business, Flying Blue",
    "ts": 1797836370000,
    "url": "https://seats.aero/i/3EOL6tf5hVvU6xle2seJZeXsk3p",
+   "id": "auto-202612210759-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612210759-2",
    "normale": null,
    "nota": "Sola andata a persona. SWISS LX1348 Zurigo–Varsavia + EuroAtlantic YU26 Varsavia–New York JFK (777-200), uno scalo. Data più conveniente 9/2/2027 (4 posti); anche 12/2 (1 posto) e da Monaco 9–10/2 via Varsavia. Tasse 158,39 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62500,
@@ -1221,11 +1259,11 @@
    "titolo": "Zurigo–New York business, Miles & More",
    "ts": 1797836370000,
    "url": "https://seats.aero/i/3IYlu7azexu1GmLV85yyZjq7vwS",
+   "id": "auto-202612210759-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612210759-3",
    "normale": null,
    "nota": "Sola andata a persona. British Airways BA117, diretto Londra LHR–New York JFK, 24/12/2026 ore 8:20 (1 posto); stesso prezzo anche BA173 del 24/12 ore 11:20 (1 posto). Tasse 759,52 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 88000,
@@ -1234,11 +1272,11 @@
    "titolo": "Londra–New York first, Avios (British)",
    "ts": 1797836370000,
    "url": "https://seats.aero/i/3NciQ4fsDKWPPglZXa2WhuH8Yn4",
+   "id": "auto-202612210759-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612210759-4",
    "normale": null,
    "nota": "Sola andata a persona. Etihad EY140, diretto Zurigo–Abu Dhabi (A321neo, letto piatto), 6/1/2027 (5 posti); stesso prezzo anche 5/1, 11/1 e 13/1 (EY142 serale). Tasse 211,30 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 44500,
@@ -1247,11 +1285,11 @@
    "titolo": "Zurigo–Abu Dhabi business, Flying Blue",
    "ts": 1797836370000,
    "url": "https://seats.aero/i/3NiEjjKDqQSsivQ6W3FUVCXb4WL",
+   "id": "auto-202612210759-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612210759-5",
    "normale": null,
    "nota": "Volo A/R da Milano da 45 € + 2 notti in doppia da 53 € a persona, prenotati separatamente. Hotel sul mare a Porto Cristo con piscina coperta e spa. Date indicate 15–17 gennaio (i link puntano all'8–10 gennaio 2027). Fonte Pirati in viaggio.",
    "prezzo": 98,
@@ -1260,11 +1298,11 @@
    "titolo": "Milano–Maiorca volo A/R + 2 notti THB Felip 4* adults only da 98 €",
    "ts": 1797836370000,
    "url": "https://www.piratinviaggio.it/pacchetti/weekend-maiorca-fuori-stagione-volo-hotel",
+   "id": "auto-202612210759-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-1",
    "normale": null,
    "nota": "Segnalata da Secret Flying il 20/12. Compagnia, scali e date disponibili sulla pagina della fonte; il prezzo varia in base alle date.",
    "prezzo": 467,
@@ -1273,11 +1311,11 @@
    "titolo": "Milano–Phnom Penh (Cambogia) A/R da 467 €",
    "ts": 1797797429324,
    "url": "https://www.secretflying.com/posts/milan-italy-to-phnom-penh-cambodia-for-only-e467-roundtrip/",
+   "id": "auto-202612202110-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF256, Parigi CDG–Singapore diretto, Boeing 777-300ER con suite. Data migliore 21/12/2026 (9 posti); stesso prezzo anche 28/12, 31/12 (anche AF182, 4 posti), 5/1 e 21/1 con 1 posto. Tasse 526,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 63750,
@@ -1286,11 +1324,11 @@
    "titolo": "Parigi–Singapore business, Flying Blue",
    "ts": 1797797429324,
    "url": "https://seats.aero/i/3FX9Zy4UnurkLaz3efpn0R9TwV6",
+   "id": "auto-202612202110-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-3",
    "normale": null,
    "nota": "Sola andata a persona. American Airlines AA109, Londra LHR–Boston diretto, Boeing 777-200. Date 22, 23, 24, 25 e 26/12/2026, 7 posti rimasti per data. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 62000,
@@ -1299,11 +1337,11 @@
    "titolo": "Londra–Boston business, Avios (Qatar)",
    "ts": 1797797429324,
    "url": "https://seats.aero/i/3LsG0gwIivkW7lmpyzD77PN86nZ",
+   "id": "auto-202612202110-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-4",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH113 + LH506, Monaco–Francoforte–San Paolo GRU, 1 scalo a Francoforte, Boeing 747-8 sul lungo raggio. Data 23/12/2026; stesso prezzo anche 22/12, 31/12/2026 e 10/02/2027 (4 posti). Posti rimasti non indicati per il 23/12. Tasse 717,50 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 70033,
@@ -1312,11 +1350,11 @@
    "titolo": "Monaco–San Paolo business, Miles & More",
    "ts": 1797797429324,
    "url": "https://seats.aero/i/3KP2hq8XAowhAGNhKyv0DU0xGbb",
+   "id": "auto-202612202110-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-5",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR120 + QR1335, Londra LHR–Doha–Nairobi, 1 scalo a Doha (suite sul primo volo, A350). Data 12/02/2027, 1 posto rimasto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 65000,
@@ -1325,11 +1363,11 @@
    "titolo": "Londra–Nairobi business, Avios (Qatar)",
    "ts": 1797797429324,
    "url": "https://seats.aero/i/3NgF8SWtCcitnL67pWNm4jw17aG",
+   "id": "auto-202612202110-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612202110-6",
    "normale": 99.99,
    "nota": "Colore Obsidian, -23%. Minimo storico dal lancio in Italia secondo TuttoAndroid (19/12). Venditore non indicato.",
    "prezzo": 76.9,
@@ -1338,11 +1376,11 @@
    "titolo": "Google Fitbit Air su Amazon a 76,90 € (minimo storico)",
    "ts": 1797797429324,
    "url": "https://www.amazon.it/dp/B0GHSNQKXX",
+   "id": "auto-202612202110-6",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612201251-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF92 (777-300ER, suite), diretto Parigi CDG–Miami. Data più conveniente 12 gennaio 2027; stesso prezzo anche 13 e 20 gennaio, e da Londra via Parigi (AF1581+AF92) l'11, 12, 13, 14 e 23 gennaio. Posti rimasti: 9. Tasse 568,19 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 45000,
@@ -1351,11 +1389,11 @@
    "titolo": "Parigi–Miami business, Flying Blue",
    "ts": 1797768300000,
    "url": "https://seats.aero/i/3E5aM25Os0xBBl8hWp1sbVViGnl",
+   "id": "auto-202612201251-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612201251-2",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH2374 Monaco–Zurigo + SWISS LX138 Zurigo–Hong Kong (777-300ER, letto piatto), uno scalo. Data più conveniente 3 febbraio 2027; stesso prezzo anche 13 e 28 gennaio e 7 febbraio. Posti rimasti: 2. Tasse 685,10 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 47050,
@@ -1364,11 +1402,11 @@
    "titolo": "Monaco–Hong Kong business, Miles & More",
    "ts": 1797768300000,
    "url": "https://seats.aero/i/3NJ0S9m2IsesIJA1L5cvo1pEn9F",
+   "id": "auto-202612201251-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612201251-3",
    "normale": null,
    "nota": "Sola andata a persona, in first. British Airways BA295 (Boeing 777), diretto Londra Heathrow–Chicago O'Hare. Data più conveniente 13 gennaio 2027; stesso prezzo anche 25 dicembre (BA295, 2 posti) e 26 gennaio (BA297). Posti rimasti: 1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 75000,
@@ -1377,11 +1415,11 @@
    "titolo": "Londra–Chicago first, Avios (Qatar)",
    "ts": 1797768300000,
    "url": "https://seats.aero/i/3NXXpUNkp5GBe5VkiH4WiCWBeZC",
+   "id": "auto-202612201251-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612201251-4",
    "normale": null,
    "nota": "Segnalato come minimo storico da iPhoneItalia nelle offerte del 19/12. Prezzo che cambia in fretta, verificare sulla scheda.",
    "prezzo": 499,
@@ -1390,11 +1428,11 @@
    "titolo": "TV Xiaomi F Pro 75\" su Amazon a 499 € (minimo storico)",
    "ts": 1797768300000,
    "url": "https://www.amazon.it/dp/B0F45BLD1H",
+   "id": "auto-202612201251-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612201251-5",
    "normale": null,
    "nota": "Segnalata come minimo storico da iPhoneItalia nelle offerte del 19/12. Verificare il prezzo sulla scheda.",
    "prezzo": 129,
@@ -1403,11 +1441,11 @@
    "titolo": "Webcam OBSBOT Tiny 2 Lite 4K su Amazon a 129 € (minimo storico)",
    "ts": 1797768300000,
    "url": "https://www.amazon.it/dp/B0CZ6XY78Y",
+   "id": "auto-202612201251-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612200800-1",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1331 Malpensa–Parigi CDG + AF26 Parigi–Los Angeles (A350, suite), 1 scalo a Parigi. Data più conveniente 22 dicembre 2026 (partenza 15:55), anche 23 dicembre. Posti rimasti: 5. Tasse 430,99 USD. Stesso prezzo anche Milano–Boston il 22 e 25 dicembre. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -1416,11 +1454,11 @@
    "titolo": "Milano–Los Angeles business, Flying Blue",
    "ts": 1797750032485,
    "url": "https://seats.aero/i/3AUQhBLoljVo6KiE3P6nBzBFN8a",
+   "id": "auto-202612200800-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612200800-3",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR120 Londra Heathrow–Doha (A350, Qsuite) + QR578 Doha–Delhi (A350), 1 scalo a Doha. Data 12 febbraio 2027 (partenza 09:25). Posti rimasti: 1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 55000,
@@ -1429,11 +1467,11 @@
    "titolo": "Londra–Delhi business, Avios (Qatar)",
    "ts": 1797750032485,
    "url": "https://seats.aero/i/3Ng5NXbpsKKPc131tjZzXkYilhk",
+   "id": "auto-202612200800-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612200800-4",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH762 Monaco–Delhi (A380, First Class), diretto. Data più conveniente 7 gennaio 2027 (partenza 12:10); altre date 19, 29, 30 gennaio, 3, 4, 5, 11, 12, 14 febbraio. Posti rimasti: 1 il 7/1, da 3 a 5 su altre date. Tasse 782,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 97386,
@@ -1442,11 +1480,11 @@
    "titolo": "Monaco–Delhi first, Miles & More",
    "ts": 1797750032485,
    "url": "https://seats.aero/i/3H5sr2yHG4LHhR46a2nL8rsJOUn",
+   "id": "auto-202612200800-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612200800-5",
    "normale": 69.99,
    "nota": "Minimo storico segnalato da TuttoAndroid il 19/12. Prezzo di listino 69,99 €.",
    "prezzo": 39.99,
@@ -1455,11 +1493,11 @@
    "titolo": "Cuffiette OPPO Enco Air5 su Amazon a 39,99 € (minimo storico)",
    "ts": 1797750032485,
    "url": "https://www.amazon.it/dp/B0H4LZDPPC",
+   "id": "auto-202612200800-5",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612192059-2",
    "normale": null,
    "nota": "Sola andata a persona. Etihad EY82, volo diretto Malpensa–Abu Dhabi su A350-1000 (suite). Data più conveniente 22/12/2026, 3 posti rimasti. Tasse 204,60 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 44000,
@@ -1468,11 +1506,11 @@
    "titolo": "Milano–Abu Dhabi business, Flying Blue",
    "ts": 1797710356570,
    "url": "https://seats.aero/i/3NhDibO3A18Qaut1ijhdvTbY77t",
+   "id": "auto-202612192059-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612192059-3",
    "normale": null,
    "nota": "Sola andata a persona. Lufthansa LH578, volo diretto notturno Monaco–Johannesburg su A350-900 (poltrona letto). Data più conveniente 25/1/2027, 1 posto rimasto; stesso prezzo anche 5/2 e 7/2 (LH578), 1 posto. Tasse 585,20 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60686,
@@ -1481,11 +1519,11 @@
    "titolo": "Monaco–Johannesburg business, Miles & More",
    "ts": 1797710356570,
    "url": "https://seats.aero/i/3IXZ8oaf7SEto7ZNWCZbnIXutyk",
+   "id": "auto-202612192059-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612192059-4",
    "normale": null,
    "nota": "Sola andata a persona, prima classe. British Airways BA117, volo diretto Heathrow–JFK su Boeing 777. Data più conveniente 25/12/2026, 2 posti rimasti; stesso prezzo anche 8/1/2027 (BA183, 1 posto). Stesso prezzo anche Londra–Chicago 25/12 (BA295), 13/1, 20/1, 26/1. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 75000,
@@ -1494,11 +1532,11 @@
    "titolo": "Londra–New York first, Avios (Qatar)",
    "ts": 1797710356570,
    "url": "https://seats.aero/i/3NcbfLULQ7T3Ii1SJBZBaf3cuY5",
+   "id": "auto-202612192059-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191959-1",
    "normale": null,
    "nota": "Sola andata a persona. Qatar Airways QR124 (A350, poltrona letto), volo diretto Malpensa–Doha. Data più conveniente 26/1/2027, 2 posti rimasti; stesso prezzo anche 21/1, 31/1, 1/2, 2/2, 6/2, 8/2, 9/2, 10/2, 11/2, 13/2, 14/2, 15/2 (QR124, QR118 serale o QR128), di solito 1 posto. Tasse non indicate. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 43000,
@@ -1507,11 +1545,11 @@
    "titolo": "Milano–Doha business, Avios (Qatar)",
    "ts": 1797706773513,
    "url": "https://seats.aero/i/397fUMBKTCtyQYXajLQM2R3nB4Y",
+   "id": "auto-202612191959-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191959-2",
    "normale": null,
    "nota": "Sola andata a persona. Air France AF1131 Malpensa–Parigi CDG + AF8 Parigi–New York JFK (777-300ER, suite individuale), 1 scalo a Parigi. Data 13/1/2027, 9 posti rimasti; stesso prezzo anche 20/12, 22/12, 23/12, 24/12 (AF1831 o AF1131 + AF8, AF1331 + AF12). Tasse 431,99 USD. Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
    "prezzo": 60000,
@@ -1520,11 +1558,11 @@
    "titolo": "Milano–New York business, Flying Blue",
    "ts": 1797706773513,
    "url": "https://seats.aero/i/3Fj2YEv8JPw3DH9U2E3oNzvGUjU",
+   "id": "auto-202612191959-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191959-4",
    "normale": null,
    "nota": "A/R a persona, voli diretti in economy da Milano Malpensa o Bergamo, andata 21/1/2027 e ritorno 24/1/2027. Compagnia non indicata (prenotazione tramite Skyscanner). Pubblicata il 17/12.",
    "prezzo": 30,
@@ -1533,11 +1571,11 @@
    "titolo": "Malpensa/Bergamo–Barcellona voli diretti A/R da 30 € (21–24 gennaio)",
    "ts": 1797706773513,
    "url": "https://www.piratinviaggio.it/voli/voli-diretti-barcellona-da-tutta-italia",
+   "id": "auto-202612191959-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191304-1",
    "normale": null,
    "nota": "Pegasus con scalo a Istanbul, economy. Viaggi feb-mar 2027, es. 9-16 feb, 21-28 feb, 2-9 mar. Da Venezia 126 € (8-15 feb, 22 feb-1 mar, 15-22 mar). Prenotazione via Skyscanner. Pubblicata il 17/12.",
    "prezzo": 114,
@@ -1546,11 +1584,11 @@
    "titolo": "Milano–Muscat (Oman) A/R Pegasus da 114 €",
    "ts": 1797681895294,
    "url": "https://www.secretflying.com/posts/european-cities-to-muscat-oman-from-only-e161-roundtrip/",
+   "id": "auto-202612191304-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191304-2",
    "normale": null,
    "nota": "Air Cairo, diretto, economy. Gennaio 2027, date dal 4-13 al 18-26 gen, es. 11-19 gen. Prenotazione via Skyscanner. Pubblicata il 18/12.",
    "prezzo": 149,
@@ -1559,11 +1597,11 @@
    "titolo": "Milano–Il Cairo volo diretto Air Cairo A/R da 149 €",
    "ts": 1797681895294,
    "url": "https://www.secretflying.com/posts/milan-italy-to-cairo-egypt-for-only-e59-roundtrip/",
+   "id": "auto-202612191304-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191304-3",
    "normale": null,
    "nota": "Pegasus con scalo a Istanbul, economy, 190-199 € da Milano. Disponibilità limitata gen-feb 2027 (es. 19-27 gen, 22-30 gen, 27 gen-3 feb). Prenotazione via Skyscanner. Pubblicata il 18/12.",
    "prezzo": 190,
@@ -1572,11 +1610,11 @@
    "titolo": "Milano–Bahrain A/R Pegasus da 190 €",
    "ts": 1797681895294,
    "url": "https://www.secretflying.com/posts/european-cities-to-bahrain-from-only-e215-roundtrip/",
+   "id": "auto-202612191304-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612191304-4",
    "normale": 629,
    "nota": "-37% sul listino, argento, due ciotole. Minimo storico secondo Libero Tecnologia del 19/12; prezzo verificato alla pubblicazione, può cambiare.",
    "prezzo": 397.99,
@@ -1585,11 +1623,11 @@
    "titolo": "Impastatrice Kenwood Titanium Chef Baker su Amazon a 397,99 € (minimo storico)",
    "ts": 1797681895294,
    "url": "https://www.amazon.it/dp/B09GKR56PD",
+   "id": "auto-202612191304-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612190810-3",
    "normale": null,
    "nota": "Amazon.it, -28% (risparmio di 70 € secondo la fonte). Minimo storico secondo Libero Tecnologia, 18/12. Scorte limitate, reso fino al 15/1/2027.",
    "prezzo": 179.99,
@@ -1598,11 +1636,11 @@
    "titolo": "Redmi Note 17 4/128 GB su Amazon a 179,99 € (minimo storico)",
    "ts": 1797664300002,
    "url": "https://www.libero.it/tecnologia/redmi-note-17-sconto-prezzo-promozione-amazon-130032",
+   "id": "auto-202612190810-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612190810-2",
    "normale": null,
    "nota": "Turkish Airlines via Istanbul, compagnia di linea. Ampia disponibilità maggio–giugno 2027 (esempio 25/5–8/6). 518 € è il prezzo minimo pubblicato per tutte le partenze (anche Roma, Vienna, Praga…): quello da Milano non è indicato a parte. Pubblicata il 17/12.",
    "prezzo": 518,
@@ -1611,11 +1649,11 @@
    "titolo": "Milano–Bangkok A/R Turkish Airlines da 518 €",
    "ts": 1797664300001,
    "url": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+   "id": "auto-202612190810-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612190810-1",
    "normale": null,
    "nota": "Condor, arrivo San José del Cabo (SJD). Viaggi a gennaio 2027 (esempio 18–25/1). 462 € è il prezzo minimo pubblicato per tutte le partenze europee (Milano, Zurigo, Monaco, Parigi, Praga…): il prezzo da Milano non è indicato. Pubblicata il 18/12.",
    "prezzo": 462,
@@ -1624,11 +1662,11 @@
    "titolo": "Milano–Los Cabos (Baja California) A/R Condor da 462 €",
    "ts": 1797664300000,
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/",
+   "id": "auto-202612190810-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612182111-1",
    "normale": null,
    "nota": "Da Malpensa esempio 9–17/02/2027, da Venezia 9–16/02/2027; periodo gennaio–aprile 2027. 24 € è il minimo tra 5 città (anche Catania, Roma, Napoli): prezzo esatto da MXP non indicato. Solo bagaglio piccolo. Pubblicata il 18/12, prenotazione via Kayak, prezzi variabili.",
    "prezzo": 24,
@@ -1637,11 +1675,11 @@
    "titolo": "Malpensa/Venezia–Alicante A/R da 24 €",
    "ts": 1797624660511,
    "url": "https://www.prontiavolare.it/voli-da-5-citta-per-alicante-181226/",
+   "id": "auto-202612182111-1",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612182111-2",
    "normale": null,
    "nota": "28/01–04/02/2027, a persona in 2 (volo 170 € A/R per due + hotel 505 € per 7 notti a Machico). Solo bagaglio a mano piccolo. Pubblicata il 17/12, prezzi variabili.",
    "prezzo": 337,
@@ -1650,11 +1688,11 @@
    "titolo": "Malpensa–Madeira volo diretto A/R + 7 notti Baía Madeira 4* con colazione da 337 €",
    "ts": 1797624660511,
    "url": "https://www.prontiavolare.it/vacanza-a-madeira-da-milano-e337/",
+   "id": "auto-202612182111-2",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612182111-3",
    "normale": null,
    "nota": "Miles & More, business ITA Airways corto raggio (es. Palermo, Londra) con partenza da aeroporti italiani, A/R. Viaggi 15/01–28/02/2027, prenotazione entro il 31/12/2026. Tasse e supplementi circa 100–250 €. Non rimborsabile né modificabile.",
    "prezzo": 20000,
@@ -1663,11 +1701,11 @@
    "titolo": "Miles & More Meilenschnäppchen: ITA Airways business dall'Italia A/R da 20.000 miglia",
    "ts": 1797624660511,
    "url": "https://reisetopia.de/meilenschnaeppchen/",
+   "id": "auto-202612182111-3",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612182111-4",
    "normale": 999.99,
    "nota": "Amazon.it, segnalata il 18/12. Listino 999,99 €, prezzo di lancio 849,99 €. Prezzo variabile.",
    "prezzo": 489,
@@ -1676,11 +1714,11 @@
    "titolo": "Robot Roborock Qrevo Edge S5A su Amazon a 489 € (minimo storico)",
    "ts": 1797624660511,
    "url": "https://www.hdblog.it/amazon/offerte/n680642/roborock-qrevo-edge-s5a-robot-offerta-sconto/",
+   "id": "auto-202612182111-4",
    "valuta": "EUR"
   },
   {
    "da": "Claude",
-   "id": "auto-202612182111-5",
    "normale": 179.99,
    "nota": "Amazon.it, versione cassa argento lucido e cinturino grigio. Prezzo con coupon da 30 € da attivare sulla pagina prodotto. Segnalata il 18/12.",
    "prezzo": 131.99,
@@ -1689,58 +1727,7 @@
    "titolo": "Google Fitbit Edge su Amazon a 131,99 € con coupon (minimo storico)",
    "ts": 1797624660511,
    "url": "https://www.hdblog.it/indossabili/offerte/n680652/google-fitbit-edge-offerta-amazon-coupon-offerta/",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "id": "auto-202612181305-1",
-   "normale": null,
-   "nota": "MXP: 14–21/01/2027 418 €, 28/01–04/02 443 €, 18–25/01 455 €. BGY: 25/01–01/02 425 €, 14–21/01 448 €, 02–09/02 495 €. Titolo 'da 418 € pp', ma la ricerca è per 2 adulti: verificare che il prezzo sia a persona. Aggiornata il 17/12, scade il 28/02/2027.",
-   "prezzo": 418,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Malpensa/Bergamo–Fuerteventura voli diretti A/R + 7 notti Hotel Taimar 4* all inclusive da 418 €",
-   "ts": 1797595526630,
-   "url": "https://www.piratinviaggio.it/pacchetti/fuerteventura-all-inclusive-low-cost",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "id": "auto-202612181305-2",
-   "normale": null,
-   "nota": "Scalo a Istanbul. Esempi da Bergamo: Abu Dhabi 3–17/02/2027, Aktau 19/02–04/03/2027. 113 € è il minimo tra tutte le città europee: prezzo esatto da Bergamo non indicato. Solo bagaglio a mano. Viaggi gennaio–aprile 2027, scadenza non indicata. Pubblicata il 17/12.",
-   "prezzo": 113,
-   "sezione": "voli",
-   "tipo": "offerta",
-   "titolo": "Pegasus sale: Bergamo–Abu Dhabi / Aktau (Kazakistan) A/R da 113 €",
-   "ts": 1797595526630,
-   "url": "https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "id": "auto-202612181305-3",
-   "normale": 499,
-   "nota": "-53%, versione Orange, senza fili. Normale = listino. Minimo storico secondo Libero Tecnologia, articolo del 18/12. Venditore non indicato: controllare prezzo e venditore sulla scheda.",
-   "prezzo": 236.55,
-   "sezione": "tech",
-   "tipo": "minimo",
-   "titolo": "Aspirapolvere Tineco PURE ONE S70 su Amazon a 236,55 € (minimo storico)",
-   "ts": 1797595526630,
-   "url": "https://www.libero.it/tecnologia/aspirapolvere-tineco-pure-one-s70-promo-130053",
-   "valuta": "EUR"
-  },
-  {
-   "da": "Claude",
-   "id": "auto-202612181305-4",
-   "normale": 499,
-   "nota": "-40%. Codice modello non indicato. Normale = listino. Minimo storico secondo Libero Tecnologia, articolo del 18/12. Controllare prezzo e modello sulla scheda.",
-   "prezzo": 300.49,
-   "sezione": "tech",
-   "tipo": "minimo",
-   "titolo": "Smart TV Samsung Crystal 50\" su Amazon a 300,49 € (minimo storico)",
-   "ts": 1797595526630,
-   "url": "https://www.libero.it/tecnologia/smart-tv-samsung-crystal-50-pollici-prezzo-sconto-offerta-amazon-130033",
+   "id": "auto-202612182111-5",
    "valuta": "EUR"
   }
  ]
