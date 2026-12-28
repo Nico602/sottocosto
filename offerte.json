@@ -1,6 +1,19 @@
 {
- "aggiornato": 1798441061622,
+ "aggiornato": 1798459158737,
  "offerte": [
+  {
+   "da": "Claude",
+   "id": "auto-202612281258-1",
+   "normale": null,
+   "nota": "Sola andata a persona. Lufthansa LH574 diretto Monaco–Città del Capo (A350, letto piatto), 13/01/2027 ore 19:25, 4 posti. Altre date allo stesso prezzo: 31/12 e 02/01 (LH574 diretto, 1-2 posti); 03, 04, 05, 07, 08, 11, 12 gennaio con scalo a Francoforte (LH576) o Zurigo (Edelweiss WK8084/8086). Tasse 585 USD (581-614 USD sulle altre date). Fonte seats.aero: ricontrolla il posto sul sito del programma prima di trasferire i punti",
+   "prezzo": 63687,
+   "sezione": "punti",
+   "tipo": "offerta",
+   "titolo": "Monaco–Città del Capo business, Miles & More",
+   "ts": 1798459134129,
+   "url": "https://seats.aero/i/3O5i4FSVPK27lekZ6Qax7hvBevl",
+   "valuta": "EUR"
+  },
   {
    "da": "Claude",
    "id": "auto-202612280757-1",
